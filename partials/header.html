@@ -1,0 +1,1081 @@
+<!-- Header Navigation Component
+     Replace logo placeholder with your actual logo image
+     Update navigation links to match your backend routing
+     Categories menu should be populated from your CMS/backend -->
+<header class="site-header">
+  <!-- Skip to main content link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Top bar with announcements/offers -->
+  <div class="top-bar bg-gradient bg-dark text-white py-2 border-bottom border-dark">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-7 text-center text-md-start">
+          <small class="d-flex align-items-center justify-content-center justify-content-md-start">
+            <span class="badge bg-success me-2">NEW</span>
+            <span>Free shipping on orders over <span class="free-shipping-threshold">RWF 50,000</span></span>
+            <span class="mx-2 d-none d-sm-inline">|</span>
+            <span class="d-none d-sm-inline">Use code: <strong>SAVE10</strong></span>
+          </small>
+        </div>
+        <div class="col-md-5 text-center text-md-end mt-2 mt-md-0">
+          <small class="d-flex align-items-center justify-content-center justify-content-md-end gap-3">
+            <a href="tel:+1234567890" class="text-white text-decoration-none hover-glow">
+              <span class="me-1">📞</span>Help Center
+            </a>
+            <a id="topbar-account-link" href="login.html" class="text-white text-decoration-none hover-glow">
+              <span class="me-1">👤</span><span id="topbar-account-text">Login / Sign Up</span>
+            </a>
+          </small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top border-bottom" aria-label="Main navigation" style="z-index: 1030;">
+    <div class="container-fluid px-3 px-lg-4">
+      <div class="d-flex align-items-center w-100">
+        <!-- Logo/Brand -->
+        <a class="navbar-brand d-flex align-items-center text-decoration-none me-3 me-lg-4" href="index.html" aria-label="Home" style="flex-shrink: 0;">
+          <div class="brand-icon-wrapper bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2" style="width: 42px; height: 42px; flex-shrink: 0;">
+            <span class="brand-logo" style="font-size: 1.4rem;">⚙️</span>
+          </div>
+          <div class="d-flex flex-column d-none d-sm-flex">
+            <span class="brand-name fw-bold text-dark" style="font-size: 1.25rem; line-height: 1.2;">Mugarura Steel</span>
+            <small class="text-muted" style="font-size: 0.65rem; line-height: 1; margin-top: -2px;">Engineering Excellence</small>
+          </div>
+        </a>
+
+        <!-- Navigation Menu Items (Left Side - Desktop) -->
+        <ul class="navbar-nav d-none d-lg-flex align-items-center me-auto mb-0" style="flex-wrap: nowrap;">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle fw-semibold px-3 py-2 d-flex align-items-center" href="#" id="categoriesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="me-2">☰</span>Categories
+            </a>
+            <ul class="dropdown-menu mega-menu p-4 shadow-lg border-0" aria-labelledby="categoriesDropdown" id="categoriesMegaMenu" style="border-radius: 12px; margin-top: 10px;">
+              <div class="container">
+                <div class="row g-4" id="categoriesMenuContent">
+                  <div class="col-12 text-center py-3">
+                    <i class="fas fa-spinner fa-spin"></i> Loading categories...
+                  </div>
+                </div>
+              </div>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3 py-2 d-flex align-items-center" href="category.html?deal=daily">
+              <span class="badge bg-danger me-2" style="font-size: 0.65rem;">HOT</span>Daily Deals
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3 py-2 d-flex align-items-center" href="category.html?deal=new">
+              <span class="badge bg-success me-2" style="font-size: 0.65rem;">NEW</span>New Arrivals
+            </a>
+          </li>
+        </ul>
+
+        <!-- Right Side: Search, Account, Cart -->
+        <div class="d-flex align-items-center gap-3 ms-auto" style="flex-shrink: 0;">
+          <!-- Desktop Search Bar (Right Side) -->
+          <div class="d-none d-lg-flex">
+            <form role="search" action="search.html" method="get">
+              <div class="input-group search-wrapper" style="width: 300px;">
+                <input 
+                  class="form-control border-2 border-primary rounded-start" 
+                  type="search" 
+                  placeholder="Search..." 
+                  aria-label="Search products" 
+                  name="q" 
+                  id="search-input-desktop"
+                  style="height: 40px; font-size: 0.9rem;"
+                >
+                <button class="btn btn-primary rounded-end px-3" type="submit" aria-label="Submit search" style="height: 40px;">
+                  <span>🔍</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Country/Region Selector -->
+          <div class="dropdown d-none d-lg-block">
+            <a class="btn btn-link text-dark text-decoration-none d-flex align-items-center px-2 py-2 border-0" href="#" id="countrySelector" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Select country">
+              <img id="selected-flag" src="https://flagcdn.com/w20/rw.png" alt="Rwanda" style="width: 20px; height: 15px; object-fit: cover; border-radius: 2px; margin-right: 0.5rem;">
+              <span class="d-none d-xl-inline fw-medium" id="selected-country" style="font-size: 0.875rem;">Rwanda</span>
+              <i class="fas fa-chevron-down ms-1" style="font-size: 0.7rem;"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow border-0" aria-labelledby="countrySelector" style="min-width: 280px; max-height: 400px; overflow-y: auto; margin-top: 8px;">
+              <li><h6 class="dropdown-header mb-0">Select Country/Region</h6></li>
+              <li><hr class="dropdown-divider my-2"></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="Rwanda" data-flag="https://flagcdn.com/w20/rw.png" data-code="RW">
+                <img src="https://flagcdn.com/w20/rw.png" alt="Rwanda" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">Rwanda</div>
+                  <small class="text-muted">RWF - Rwandan Franc</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="Kenya" data-flag="https://flagcdn.com/w20/ke.png" data-code="KE">
+                <img src="https://flagcdn.com/w20/ke.png" alt="Kenya" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">Kenya</div>
+                  <small class="text-muted">KES - Kenyan Shilling</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="Tanzania" data-flag="https://flagcdn.com/w20/tz.png" data-code="TZ">
+                <img src="https://flagcdn.com/w20/tz.png" alt="Tanzania" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">Tanzania</div>
+                  <small class="text-muted">TZS - Tanzanian Shilling</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="Uganda" data-flag="https://flagcdn.com/w20/ug.png" data-code="UG">
+                <img src="https://flagcdn.com/w20/ug.png" alt="Uganda" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">Uganda</div>
+                  <small class="text-muted">UGX - Ugandan Shilling</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="South Africa" data-flag="https://flagcdn.com/w20/za.png" data-code="ZA">
+                <img src="https://flagcdn.com/w20/za.png" alt="South Africa" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">South Africa</div>
+                  <small class="text-muted">ZAR - South African Rand</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="Nigeria" data-flag="https://flagcdn.com/w20/ng.png" data-code="NG">
+                <img src="https://flagcdn.com/w20/ng.png" alt="Nigeria" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">Nigeria</div>
+                  <small class="text-muted">NGN - Nigerian Naira</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="Ghana" data-flag="https://flagcdn.com/w20/gh.png" data-code="GH">
+                <img src="https://flagcdn.com/w20/gh.png" alt="Ghana" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">Ghana</div>
+                  <small class="text-muted">GHS - Ghanaian Cedi</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="Ethiopia" data-flag="https://flagcdn.com/w20/et.png" data-code="ET">
+                <img src="https://flagcdn.com/w20/et.png" alt="Ethiopia" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">Ethiopia</div>
+                  <small class="text-muted">ETB - Ethiopian Birr</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><hr class="dropdown-divider my-2"></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="United States" data-flag="https://flagcdn.com/w20/us.png" data-code="US">
+                <img src="https://flagcdn.com/w20/us.png" alt="United States" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">United States</div>
+                  <small class="text-muted">USD - US Dollar</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="United Kingdom" data-flag="https://flagcdn.com/w20/gb.png" data-code="GB">
+                <img src="https://flagcdn.com/w20/gb.png" alt="United Kingdom" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">United Kingdom</div>
+                  <small class="text-muted">GBP - British Pound</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="United Arab Emirates" data-flag="https://flagcdn.com/w20/ae.png" data-code="AE">
+                <img src="https://flagcdn.com/w20/ae.png" alt="United Arab Emirates" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">United Arab Emirates</div>
+                  <small class="text-muted">AED - UAE Dirham</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="India" data-flag="https://flagcdn.com/w20/in.png" data-code="IN">
+                <img src="https://flagcdn.com/w20/in.png" alt="India" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">India</div>
+                  <small class="text-muted">INR - Indian Rupee</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+              <li><a class="dropdown-item country-option py-2" href="#" data-country="China" data-flag="https://flagcdn.com/w20/cn.png" data-code="CN">
+                <img src="https://flagcdn.com/w20/cn.png" alt="China" style="width: 24px; height: 18px; object-fit: cover; border-radius: 2px; margin-right: 0.75rem;">
+                <div class="d-inline-block">
+                  <div class="fw-semibold">China</div>
+                  <small class="text-muted">CNY - Chinese Yuan</small>
+                </div>
+                <i class="fas fa-check ms-auto text-primary" style="display: none;"></i>
+              </a></li>
+            </ul>
+          </div>
+
+          <!-- Mobile search toggle button -->
+          <button class="btn btn-link text-dark d-lg-none p-2 border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mobile-search" aria-expanded="false" aria-label="Toggle search">
+            <span style="font-size: 1.3rem;">🔍</span>
+          </button>
+
+          <!-- Wishlist Button -->
+          <a href="account.html#wishlist" class="btn btn-link text-dark position-relative p-2 border-0 d-none d-md-block" aria-label="Wishlist">
+            <i class="fas fa-heart" style="font-size: 1.3rem;"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger wishlist-count" style="font-size: 0.7rem; min-width: 18px; padding: 2px 6px;">0</span>
+          </a>
+
+          <!-- Cart Button -->
+          <a href="cart.html" class="btn btn-link text-dark position-relative p-2 border-0" aria-label="Shopping cart">
+            <span style="font-size: 1.3rem;">🛒</span>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count" style="font-size: 0.7rem; min-width: 18px; padding: 2px 6px;">0</span>
+          </a>
+
+          <!-- Hamburger menu toggle -->
+          <button class="navbar-toggler border-0 p-2 d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation" style="box-shadow: none;">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Search Bar (Collapsible) -->
+    <div class="container-fluid px-3 px-lg-4">
+      <div class="collapse border-top bg-light" id="mobile-search">
+        <form class="p-3" role="search" action="search.html" method="get">
+          <div class="input-group">
+            <input 
+              class="form-control border-2 border-primary" 
+              type="search" 
+              placeholder="Search products..." 
+              aria-label="Search products" 
+              name="q" 
+              id="search-input-mobile"
+              style="height: 42px;"
+            >
+            <button class="btn btn-primary" type="submit" aria-label="Submit search" style="height: 42px;">
+              <span>🔍</span> Search
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Collapsible navbar content (Mobile Menu ONLY) -->
+    <div class="container-fluid px-3 px-lg-4 d-lg-none">
+      <div class="collapse navbar-collapse border-top bg-white" id="navbarMain">
+        <!-- Categories Dropdown/Mega Menu -->
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 mt-2">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle fw-semibold px-3 py-2 d-flex align-items-center" href="#" id="categoriesDropdownMobile" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="me-2">☰</span>Categories
+            </a>
+            <ul class="dropdown-menu mega-menu p-4 shadow-lg border-0" aria-labelledby="categoriesDropdownMobile" id="categoriesMegaMenuMobile" style="border-radius: 12px; margin-top: 10px;">
+              <div class="container">
+                <div class="row g-4" id="categoriesMenuContentMobile">
+                  <div class="col-12 text-center py-3">
+                    <i class="fas fa-spinner fa-spin"></i> Loading categories...
+                  </div>
+                </div>
+              </div>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3 py-2 d-flex align-items-center" href="category.html?deal=daily">
+              <span class="badge bg-danger me-2" style="font-size: 0.65rem;">HOT</span>Daily Deals
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3 py-2 d-flex align-items-center" href="category.html?deal=new">
+              <span class="badge bg-success me-2" style="font-size: 0.65rem;">NEW</span>New Arrivals
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<script>
+  // User Authentication State Management
+  (function() {
+    // Check if user is logged in
+    function isLoggedIn() {
+      const userData = localStorage.getItem('userData');
+      return userData !== null;
+    }
+    
+    // Get user data from localStorage
+    function getUserData() {
+      const userData = localStorage.getItem('userData');
+      if (userData) {
+        try {
+          return JSON.parse(userData);
+        } catch (e) {
+          return null;
+        }
+      }
+      return null;
+    }
+    
+    // Update header based on login state
+    function updateHeader() {
+      const userData = getUserData();
+      const isLoggedInUser = userData !== null;
+      const username = userData ? (userData.username || userData.fullName || 'User') : '';
+      
+      // Top bar account link
+      const topbarLink = document.getElementById('topbar-account-link');
+      const topbarText = document.getElementById('topbar-account-text');
+      
+      if (isLoggedInUser) {
+        // Show logged in UI - link to account page
+        if (topbarText) topbarText.textContent = username;
+        
+        // Update top bar link to go to account page
+        if (topbarLink) {
+          topbarLink.href = 'account.html';
+          topbarLink.onclick = null;
+        }
+      } else {
+        // Show logged out UI - link to login page
+        if (topbarText) topbarText.textContent = 'Login / Sign Up';
+        
+        // Update top bar link to go to login page
+        if (topbarLink) {
+          topbarLink.href = 'login.html';
+          topbarLink.onclick = null;
+        }
+      }
+    }
+    
+    // Logout function
+    function logout() {
+      localStorage.removeItem('userData');
+      localStorage.removeItem('isLoggedIn');
+      updateHeader();
+      
+      // Redirect to homepage
+      if (window.location.pathname.includes('admin')) {
+        window.location.href = '../index.html';
+      } else {
+        window.location.href = 'index.html';
+      }
+    }
+    
+    // Initialize on page load
+    document.addEventListener('DOMContentLoaded', function() {
+      updateHeader();
+    });
+    
+    // Also update immediately if DOM is already loaded
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', updateHeader);
+    } else {
+      updateHeader();
+    }
+    
+    // Listen for storage changes (for multi-tab sync)
+    window.addEventListener('storage', function(e) {
+      if (e.key === 'userData' || e.key === 'isLoggedIn') {
+        updateHeader();
+      }
+    });
+    
+    // Country/Region Selector Functionality
+    (function() {
+      // Get saved country or default to Rwanda
+      function getSavedCountry() {
+        const saved = localStorage.getItem('selectedCountry');
+        if (saved) {
+          try {
+            return JSON.parse(saved);
+          } catch (e) {
+            return null;
+          }
+        }
+        return { country: 'Rwanda', flag: 'https://flagcdn.com/w20/rw.png', code: 'RW' };
+      }
+      
+      // Currency conversion rates (base: RWF - Rwandan Franc)
+      const currencyRates = {
+        'RW': { code: 'RWF', symbol: 'RWF', rate: 1, name: 'Rwandan Franc' },
+        'KE': { code: 'KES', symbol: 'KES', rate: 0.12, name: 'Kenyan Shilling' },
+        'TZ': { code: 'TZS', symbol: 'TZS', rate: 0.045, name: 'Tanzanian Shilling' },
+        'UG': { code: 'UGX', symbol: 'UGX', rate: 0.027, name: 'Ugandan Shilling' },
+        'ZA': { code: 'ZAR', symbol: 'R', rate: 0.0072, name: 'South African Rand' },
+        'NG': { code: 'NGN', symbol: '₦', rate: 0.0065, name: 'Nigerian Naira' },
+        'GH': { code: 'GHS', symbol: '₵', rate: 0.0052, name: 'Ghanaian Cedi' },
+        'ET': { code: 'ETB', symbol: 'Br', rate: 0.014, name: 'Ethiopian Birr' },
+        'US': { code: 'USD', symbol: '$', rate: 0.00081, name: 'US Dollar' },
+        'GB': { code: 'GBP', symbol: '£', rate: 0.00063, name: 'British Pound' },
+        'AE': { code: 'AED', symbol: 'AED', rate: 0.0030, name: 'UAE Dirham' },
+        'IN': { code: 'INR', symbol: '₹', rate: 0.067, name: 'Indian Rupee' },
+        'CN': { code: 'CNY', symbol: '¥', rate: 0.0058, name: 'Chinese Yuan' }
+      };
+      
+      // Convert price from RWF to selected currency
+      function convertPrice(rwfPrice, countryCode) {
+        const currency = currencyRates[countryCode];
+        if (!currency) return { value: rwfPrice, formatted: `RWF ${rwfPrice.toLocaleString()}` };
+        
+        const convertedValue = rwfPrice * currency.rate;
+        
+        // Format based on currency
+        let formatted;
+        if (currency.symbol === '$' || currency.symbol === '£' || currency.symbol === '₹' || currency.symbol === '¥') {
+          formatted = `${currency.symbol}${convertedValue.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+        } else if (currency.symbol === '₦' || currency.symbol === '₵') {
+          formatted = `${currency.symbol}${Math.round(convertedValue).toLocaleString()}`;
+        } else if (currency.symbol === 'R') {
+          formatted = `${currency.symbol}${convertedValue.toLocaleString('en-ZA', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+        } else {
+          formatted = `${currency.code} ${Math.round(convertedValue).toLocaleString()}`;
+        }
+        
+        return { value: convertedValue, formatted: formatted };
+      }
+      
+      // Convert all prices on the page
+      function convertAllPrices(countryCode) {
+        const currency = currencyRates[countryCode] || currencyRates['RW'];
+        
+        // Convert product card prices
+        document.querySelectorAll('.product-price .h5').forEach(priceEl => {
+          const priceText = priceEl.textContent.replace(/[^\d]/g, '');
+          if (priceText && !priceEl.hasAttribute('data-original-rwf')) {
+            const originalPrice = parseInt(priceText);
+            priceEl.setAttribute('data-original-rwf', originalPrice);
+            const converted = convertPrice(originalPrice, countryCode);
+            priceEl.textContent = converted.formatted;
+            priceEl.classList.add('currency-converted');
+          } else if (priceEl.hasAttribute('data-original-rwf')) {
+            const originalPrice = parseInt(priceEl.getAttribute('data-original-rwf'));
+            const converted = convertPrice(originalPrice, countryCode);
+            priceEl.textContent = converted.formatted;
+          }
+        });
+        
+        // Convert original/strikethrough prices
+        document.querySelectorAll('.product-price .text-decoration-line-through').forEach(priceEl => {
+          const priceText = priceEl.textContent.replace(/[^\d]/g, '');
+          if (priceText && !priceEl.hasAttribute('data-original-rwf')) {
+            const originalPrice = parseInt(priceText);
+            priceEl.setAttribute('data-original-rwf', originalPrice);
+            const converted = convertPrice(originalPrice, countryCode);
+            priceEl.textContent = converted.formatted;
+            priceEl.classList.add('currency-converted');
+          } else if (priceEl.hasAttribute('data-original-rwf')) {
+            const originalPrice = parseInt(priceEl.getAttribute('data-original-rwf'));
+            const converted = convertPrice(originalPrice, countryCode);
+            priceEl.textContent = converted.formatted;
+          }
+        });
+        
+        // Convert prices in h2, h3, h4 elements (for product pages, etc.)
+        document.querySelectorAll('h2.text-primary, h3.text-primary, h4.text-primary, .h2.text-primary, .h3.text-primary, .h4.text-primary').forEach(priceEl => {
+          const priceText = priceEl.textContent.replace(/[^\d]/g, '');
+          if (priceText && priceText.length > 2 && !priceEl.hasAttribute('data-original-rwf')) {
+            const originalPrice = parseInt(priceText);
+            if (originalPrice > 1000) { // Likely a price
+              priceEl.setAttribute('data-original-rwf', originalPrice);
+              const converted = convertPrice(originalPrice, countryCode);
+              priceEl.textContent = converted.formatted;
+              priceEl.classList.add('currency-converted');
+            }
+          } else if (priceEl.hasAttribute('data-original-rwf')) {
+            const originalPrice = parseInt(priceEl.getAttribute('data-original-rwf'));
+            const converted = convertPrice(originalPrice, countryCode);
+            priceEl.textContent = converted.formatted;
+          }
+        });
+        
+        // Convert free shipping threshold in top bar
+        const freeShippingThreshold = document.querySelector('.free-shipping-threshold');
+        if (freeShippingThreshold) {
+          const converted = convertPrice(50000, countryCode);
+          freeShippingThreshold.textContent = converted.formatted;
+        }
+      }
+      
+      // Save selected country
+      function saveCountry(country, flag, code) {
+        const countryData = { country, flag, code };
+        localStorage.setItem('selectedCountry', JSON.stringify(countryData));
+        
+        // Update display
+        const flagElement = document.getElementById('selected-flag');
+        const countryElement = document.getElementById('selected-country');
+        if (flagElement) {
+          flagElement.src = flag;
+          flagElement.alt = country;
+        }
+        if (countryElement) countryElement.textContent = country;
+        
+        // Update checkmarks
+        document.querySelectorAll('.country-option').forEach(option => {
+          const checkIcon = option.querySelector('.fa-check');
+          if (option.getAttribute('data-country') === country) {
+            if (checkIcon) checkIcon.style.display = 'inline-block';
+            option.classList.add('active');
+          } else {
+            if (checkIcon) checkIcon.style.display = 'none';
+            option.classList.remove('active');
+          }
+        });
+        
+        // Convert all prices on the page
+        convertAllPrices(code);
+        
+        // Trigger custom event for other scripts
+        window.dispatchEvent(new CustomEvent('currencyChanged', { detail: { code, currency: currencyRates[code] } }));
+      }
+      
+      // Initialize country selector
+      function initCountrySelector() {
+        const savedCountry = getSavedCountry();
+        saveCountry(savedCountry.country, savedCountry.flag, savedCountry.code);
+        
+        // Add click handlers to country options
+        document.querySelectorAll('.country-option').forEach(option => {
+          option.addEventListener('click', function(e) {
+            e.preventDefault();
+            const country = this.getAttribute('data-country');
+            const flag = this.getAttribute('data-flag');
+            const code = this.getAttribute('data-code');
+            
+            saveCountry(country, flag, code);
+            
+            // Close dropdown
+            const dropdown = bootstrap.Dropdown.getInstance(document.getElementById('countrySelector'));
+            if (dropdown) dropdown.hide();
+          });
+        });
+      }
+      
+      // Listen for storage changes to update prices across tabs
+      window.addEventListener('storage', function(e) {
+        if (e.key === 'selectedCountry') {
+          try {
+            const countryData = JSON.parse(e.newValue);
+            if (countryData) {
+              convertAllPrices(countryData.code);
+            }
+          } catch (err) {
+            console.error('Error parsing country data:', err);
+          }
+        }
+      });
+      
+      // Listen for currency change event
+      window.addEventListener('currencyChanged', function(e) {
+        convertAllPrices(e.detail.code);
+      });
+      
+      // Initialize when DOM is ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initCountrySelector);
+      } else {
+        // Use setTimeout to ensure Bootstrap is loaded
+        setTimeout(initCountrySelector, 100);
+      }
+    })();
+    
+    // Load categories from database for menu
+    let categoriesLoaded = false;
+    let categoriesCache = null;
+    
+    function loadCategoriesMenu(forceReload = false) {
+      // Check if already loaded (but always render to ensure it's visible)
+      if (categoriesLoaded && categoriesCache && !forceReload) {
+        console.log('Categories already loaded, rendering from cache');
+        renderCategories(categoriesCache);
+        return;
+      }
+      
+      console.log('Loading categories from API. Force reload:', forceReload);
+      
+      // Get base URL - adjust for different page locations
+      let baseUrl = 'api/categories/list.php';
+      const path = window.location.pathname;
+      
+      if (path.includes('/admin/')) {
+        baseUrl = '../api/categories/list.php';
+      } else if (!path.endsWith('index.html') && !path.endsWith('/')) {
+        // For product.html, category.html, etc.
+        baseUrl = 'api/categories/list.php';
+      }
+      
+      console.log('Loading categories from:', baseUrl);
+      
+      // Show loading state only if not already showing categories
+      const desktopMenu = document.getElementById('categoriesMenuContent');
+      const mobileMenu = document.getElementById('categoriesMenuContentMobile');
+      
+      // Only show loading if we don't have cached categories to display
+      if (desktopMenu) {
+        const currentContent = desktopMenu.innerHTML;
+        if (!currentContent.includes('dropdown-item') && !currentContent.includes('No categories')) {
+          desktopMenu.innerHTML = '<div class="col-12 text-center py-3"><i class="fas fa-spinner fa-spin"></i> Loading categories...</div>';
+        }
+      }
+      
+      if (mobileMenu) {
+        const currentContent = mobileMenu.innerHTML;
+        if (!currentContent.includes('dropdown-item') && !currentContent.includes('No categories')) {
+          mobileMenu.innerHTML = '<div class="col-12 text-center py-3"><i class="fas fa-spinner fa-spin"></i> Loading categories...</div>';
+        }
+      }
+      
+      fetch(baseUrl)
+        .then(response => {
+          console.log('Categories API response status:', response.status);
+          console.log('Categories API URL:', baseUrl);
+          
+          if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+          }
+          
+          // Check content type
+          const contentType = response.headers.get('content-type');
+          if (contentType && !contentType.includes('application/json')) {
+            return response.text().then(text => {
+              console.error('Non-JSON response:', text.substring(0, 500));
+              throw new Error('Server returned non-JSON response');
+            });
+          }
+          
+          return response.json();
+        })
+        .then(data => {
+          console.log('Categories data received:', data);
+          console.log('Data structure:', typeof data, 'success:', data.success, 'data length:', data.data ? data.data.length : 'no data');
+          
+          if (data && data.success && data.data && Array.isArray(data.data) && data.data.length > 0) {
+            categoriesCache = data.data;
+            categoriesLoaded = true;
+            console.log('✅ Successfully loaded', data.data.length, 'categories from API');
+            console.log('Category names:', data.data.map(c => c.name).join(', '));
+            
+            // Render immediately
+            renderCategories(data.data);
+            
+            // Verify render worked
+            setTimeout(() => {
+              const desktopMenu = document.getElementById('categoriesMenuContent');
+              const mobileMenu = document.getElementById('categoriesMenuContentMobile');
+              
+              if (desktopMenu) {
+                const rendered = desktopMenu.innerHTML;
+                if (rendered.includes('Loading categories') || rendered.length < 100) {
+                  console.error('⚠️ Categories did not render properly! Forcing re-render...');
+                  renderCategories(data.data);
+                } else {
+                  console.log('✅ Desktop menu successfully rendered with', rendered.length, 'characters');
+                }
+              }
+              
+              if (mobileMenu) {
+                const rendered = mobileMenu.innerHTML;
+                if (rendered.includes('Loading categories') || rendered.length < 100) {
+                  console.error('⚠️ Mobile categories did not render properly! Forcing re-render...');
+                  renderCategories(data.data);
+                } else {
+                  console.log('✅ Mobile menu successfully rendered with', rendered.length, 'characters');
+                }
+              }
+            }, 100);
+          } else {
+            // No categories or invalid response
+            console.log('No categories found in response. Response:', JSON.stringify(data));
+            categoriesLoaded = true; // Mark as loaded even if empty
+            const desktopMenu = document.getElementById('categoriesMenuContent');
+            const mobileMenu = document.getElementById('categoriesMenuContentMobile');
+            const noCatsMsg = '<div class="col-12 text-center py-3 text-muted">No categories available in database</div>';
+            if (desktopMenu) desktopMenu.innerHTML = noCatsMsg;
+            if (mobileMenu) mobileMenu.innerHTML = noCatsMsg;
+          }
+        })
+        .catch(error => {
+          console.error('Error loading categories for menu:', error);
+          console.error('Error stack:', error.stack);
+          categoriesLoaded = false; // Allow retry
+          const desktopMenu = document.getElementById('categoriesMenuContent');
+          const mobileMenu = document.getElementById('categoriesMenuContentMobile');
+          const errorMsg = `<div class="col-12 text-center py-3 text-danger">
+            <strong>Error loading categories</strong><br>
+            <small>${error.message}</small><br>
+            <button class="btn btn-sm btn-outline-primary mt-2" onclick="window.loadCategoriesIfNeeded()">Retry</button>
+          </div>`;
+          if (desktopMenu) desktopMenu.innerHTML = errorMsg;
+          if (mobileMenu) mobileMenu.innerHTML = errorMsg;
+        });
+    }
+    
+    // Render categories to menu
+    function renderCategories(categories) {
+      console.log('renderCategories called with', categories.length, 'categories');
+      
+      const desktopMenu = document.getElementById('categoriesMenuContent');
+      const mobileMenu = document.getElementById('categoriesMenuContentMobile');
+      
+      if (!desktopMenu && !mobileMenu) {
+        console.warn('Category menu containers not found when rendering. Desktop:', !!desktopMenu, 'Mobile:', !!mobileMenu);
+        return;
+      }
+      
+      // Validate categories array
+      if (!Array.isArray(categories) || categories.length === 0) {
+        console.warn('Invalid categories array:', categories);
+        const errorMsg = '<div class="col-12 text-center py-3 text-muted">No categories available</div>';
+        if (desktopMenu) desktopMenu.innerHTML = errorMsg;
+        if (mobileMenu) mobileMenu.innerHTML = errorMsg;
+        return;
+      }
+      
+      // Group categories by parent if they have parent_id
+      const parentCategories = categories.filter(cat => !cat.parent_id || cat.parent_id === null || cat.parent_id === '0');
+      const childCategories = categories.filter(cat => cat.parent_id && cat.parent_id !== null && cat.parent_id !== '0');
+      
+      console.log('Parent categories:', parentCategories.length, 'Child categories:', childCategories.length);
+      
+      let menuHTML = '';
+      
+      // If we have parent-child structure, group them
+      if (parentCategories.length > 0 && childCategories.length > 0) {
+        console.log('Using parent-child structure');
+        const categoriesByParent = {};
+        parentCategories.forEach(parent => {
+          const children = childCategories.filter(child => child.parent_id == parent.id);
+          if (children.length > 0 || parentCategories.length === 1) {
+            categoriesByParent[parent.id] = {
+              parent: parent,
+              children: children
+            };
+          }
+        });
+        
+        const colsPerRow = Math.min(Object.keys(categoriesByParent).length, 4);
+        const colClass = colsPerRow === 1 ? 'col-md-12' : colsPerRow === 2 ? 'col-md-6' : colsPerRow === 3 ? 'col-md-4' : 'col-md-3';
+        
+        menuHTML = Object.values(categoriesByParent).map(group => {
+          return `
+            <div class="${colClass}">
+              <h6 class="dropdown-header text-primary fw-bold mb-3 pb-2 border-bottom">${(group.parent.name || 'Category').replace(/'/g, '&#39;')}</h6>
+              ${group.children.length > 0 ? group.children.map(child => {
+                const catSlug = child.slug || child.id || (child.name ? child.name.toLowerCase().replace(/\s+/g, '-') : '');
+                const catName = (child.name || 'Unnamed Category').replace(/'/g, '&#39;');
+                return `<a class="dropdown-item py-2 px-3 rounded mb-1" href="category.html?cat=${encodeURIComponent(catSlug)}">${catName}</a>`;
+              }).join('') : `<a class="dropdown-item py-2 px-3 rounded mb-1" href="category.html?cat=${encodeURIComponent(group.parent.slug || group.parent.id || (group.parent.name ? group.parent.name.toLowerCase().replace(/\s+/g, '-') : ''))}">View All</a>`}
+            </div>
+          `;
+        }).join('');
+      } else {
+        // Flat category list - show all categories in columns
+        console.log('Using flat category list');
+        const colsPerRow = categories.length <= 4 ? categories.length : Math.min(Math.ceil(categories.length / 8), 4);
+        const colClass = colsPerRow === 1 ? 'col-md-12' : colsPerRow === 2 ? 'col-md-6' : colsPerRow === 3 ? 'col-md-4' : 'col-md-3';
+        const itemsPerCol = Math.ceil(categories.length / colsPerRow);
+        
+        // Group categories into columns
+        for (let i = 0; i < colsPerRow; i++) {
+          const startIdx = i * itemsPerCol;
+          const endIdx = Math.min(startIdx + itemsPerCol, categories.length);
+          const colCategories = categories.slice(startIdx, endIdx);
+          
+          if (colCategories.length > 0) {
+            menuHTML += `
+              <div class="${colClass}">
+                ${colCategories.map((cat) => {
+                  const catSlug = cat.slug || cat.id || (cat.name ? cat.name.toLowerCase().replace(/\s+/g, '-') : '');
+                  const catName = (cat.name || 'Unnamed Category').replace(/'/g, '&#39;');
+                  return `<a class="dropdown-item py-2 px-3 rounded mb-1" href="category.html?cat=${encodeURIComponent(catSlug)}">${catName}</a>`;
+                }).join('')}
+              </div>
+            `;
+          }
+        }
+      }
+      
+      console.log('Generated menu HTML length:', menuHTML.length);
+      console.log('Menu HTML preview:', menuHTML.substring(0, 200));
+      
+      if (!menuHTML || menuHTML.trim() === '') {
+        console.error('Menu HTML is empty!');
+        menuHTML = '<div class="col-12 text-center py-3 text-muted">No categories available</div>';
+      }
+      
+      // Update menus with force verification
+      if (desktopMenu) {
+        const oldHTML = desktopMenu.innerHTML;
+        console.log('Updating desktop menu. Current content length:', oldHTML.length);
+        
+        // Clear and set new content
+        desktopMenu.innerHTML = '';
+        desktopMenu.innerHTML = menuHTML;
+        
+        // Force browser to process the change
+        desktopMenu.offsetHeight; // Trigger reflow
+        
+        const newHTML = desktopMenu.innerHTML;
+        console.log('Desktop menu update complete. New length:', newHTML.length);
+        
+        // Verify the update actually happened
+        if (newHTML === oldHTML && oldHTML.includes('Loading categories')) {
+          console.error('❌ Update failed - content unchanged. Trying different approach...');
+          // Try replacing the entire parent row
+          const parentRow = desktopMenu.parentElement;
+          if (parentRow) {
+            parentRow.innerHTML = `<div class="row g-4" id="categoriesMenuContent">${menuHTML}</div>`;
+            console.log('Forced update via parent replacement');
+          }
+        } else if (newHTML.length < 100 && !newHTML.includes('dropdown-item')) {
+          console.error('❌ Update produced invalid content. Retrying...');
+          setTimeout(() => {
+            desktopMenu.innerHTML = menuHTML;
+            desktopMenu.offsetHeight;
+            console.log('Retry result length:', desktopMenu.innerHTML.length);
+          }, 50);
+        } else {
+          console.log('✅ Desktop menu successfully updated with', newHTML.match(/dropdown-item/g)?.length || 0, 'category links');
+        }
+      }
+      
+      if (mobileMenu) {
+        const oldHTML = mobileMenu.innerHTML;
+        console.log('Updating mobile menu. Current content length:', oldHTML.length);
+        
+        mobileMenu.innerHTML = '';
+        mobileMenu.innerHTML = menuHTML;
+        mobileMenu.offsetHeight; // Force reflow
+        
+        const newHTML = mobileMenu.innerHTML;
+        console.log('Mobile menu update complete. New length:', newHTML.length);
+        
+        if (newHTML === oldHTML && oldHTML.includes('Loading categories')) {
+          console.error('❌ Mobile update failed. Trying different approach...');
+          const parentRow = mobileMenu.parentElement;
+          if (parentRow) {
+            parentRow.innerHTML = `<div class="row g-4" id="categoriesMenuContentMobile">${menuHTML}</div>`;
+          }
+        } else if (newHTML.length < 100 && !newHTML.includes('dropdown-item')) {
+          setTimeout(() => {
+            mobileMenu.innerHTML = menuHTML;
+            mobileMenu.offsetHeight;
+          }, 50);
+        } else {
+          console.log('✅ Mobile menu successfully updated with', newHTML.match(/dropdown-item/g)?.length || 0, 'category links');
+        }
+      }
+    }
+    
+    // Load categories when dropdown is shown
+    function setupCategoriesDropdown() {
+      // Desktop dropdown - attach to both toggle and menu
+      const categoriesDropdown = document.getElementById('categoriesDropdown');
+      const categoriesMegaMenu = document.getElementById('categoriesMegaMenu');
+      
+      if (categoriesDropdown) {
+        // Primary: Click event on the toggle button - IMMEDIATE action
+        categoriesDropdown.addEventListener('click', function(e) {
+          console.log('=== Categories button clicked ===');
+          const menuContent = document.getElementById('categoriesMenuContent');
+          
+          // Check immediately if content needs loading
+          if (menuContent) {
+            const currentContent = menuContent.innerHTML;
+            console.log('Current menu content:', currentContent.substring(0, 100));
+            
+            if (currentContent.includes('Loading categories') || !categoriesLoaded || !categoriesCache) {
+              console.log('Categories not loaded - loading now');
+              loadCategoriesMenu();
+            } else if (categoriesCache) {
+              console.log('Categories cached - rendering immediately');
+              renderCategories(categoriesCache);
+            }
+          } else {
+            console.warn('Menu content element not found!');
+            // Still try to load
+            if (!categoriesLoaded || !categoriesCache) {
+              loadCategoriesMenu();
+            }
+          }
+          
+          // Also check again after dropdown opens (backup)
+          setTimeout(() => {
+            const menuContent2 = document.getElementById('categoriesMenuContent');
+            if (menuContent2 && (menuContent2.innerHTML.includes('Loading categories') || !categoriesCache)) {
+              console.log('Backup check - still showing loading, forcing reload');
+              loadCategoriesMenu();
+            }
+          }, 200);
+        });
+        
+        // Bootstrap dropdown events on the toggle (these bubble from the menu)
+        categoriesDropdown.addEventListener('show.bs.dropdown', function(e) {
+          console.log('Bootstrap show.bs.dropdown event fired');
+          loadCategoriesMenu(true);
+        });
+        
+        categoriesDropdown.addEventListener('shown.bs.dropdown', function() {
+          console.log('Bootstrap shown.bs.dropdown event fired');
+          if (categoriesCache) {
+            renderCategories(categoriesCache);
+          } else if (!categoriesLoaded) {
+            loadCategoriesMenu();
+          }
+        });
+        
+        // Hover to preload
+        categoriesDropdown.addEventListener('mouseenter', function() {
+          if (!categoriesLoaded || !categoriesCache) {
+            console.log('Hover - preloading categories');
+            loadCategoriesMenu();
+          }
+        });
+      }
+      
+      // Also attach to the dropdown menu element itself
+      if (categoriesMegaMenu) {
+        categoriesMegaMenu.addEventListener('show.bs.dropdown', function() {
+          console.log('Dropdown menu show event');
+          loadCategoriesMenu(true);
+        });
+      }
+      
+      // Mobile dropdown
+      const categoriesDropdownMobile = document.getElementById('categoriesDropdownMobile');
+      const categoriesMegaMenuMobile = document.getElementById('categoriesMegaMenuMobile');
+      
+      if (categoriesDropdownMobile) {
+        categoriesDropdownMobile.addEventListener('click', function() {
+          console.log('Categories button (mobile) clicked');
+          setTimeout(() => {
+            if (!categoriesLoaded || !categoriesCache) {
+              loadCategoriesMenu();
+            } else {
+              renderCategories(categoriesCache);
+            }
+          }, 150);
+        });
+        
+        categoriesDropdownMobile.addEventListener('show.bs.dropdown', function() {
+          loadCategoriesMenu(true);
+        });
+        
+        categoriesDropdownMobile.addEventListener('shown.bs.dropdown', function() {
+          if (categoriesCache) {
+            renderCategories(categoriesCache);
+          } else {
+            loadCategoriesMenu();
+          }
+        });
+        
+        // Touch for preload
+        categoriesDropdownMobile.addEventListener('touchstart', function() {
+          if (!categoriesLoaded || !categoriesCache) {
+            loadCategoriesMenu();
+          }
+        });
+      }
+      
+      if (categoriesMegaMenuMobile) {
+        categoriesMegaMenuMobile.addEventListener('show.bs.dropdown', function() {
+          loadCategoriesMenu(true);
+        });
+      }
+      
+      // Also try to load on page load - but with multiple retries
+      let loadAttempts = 0;
+      const maxLoadAttempts = 5;
+      
+      function tryLoadOnPageLoad() {
+        loadAttempts++;
+        const menuContent = document.getElementById('categoriesMenuContent');
+        if (menuContent && !categoriesLoaded) {
+          console.log('Attempting to load categories on page load (attempt', loadAttempts, ')');
+          loadCategoriesMenu();
+        } else if (loadAttempts < maxLoadAttempts && !menuContent) {
+          setTimeout(tryLoadOnPageLoad, 300);
+        }
+      }
+      
+      setTimeout(tryLoadOnPageLoad, 500);
+    }
+    
+    // Wait for DOM to be ready and setup categories
+    function initCategories() {
+      // Setup dropdown listeners multiple times to catch dynamic loading
+      let attempts = 0;
+      const maxAttempts = 10;
+      
+      function trySetup() {
+        attempts++;
+        const categoriesDropdown = document.getElementById('categoriesDropdown');
+        const categoriesDropdownMobile = document.getElementById('categoriesDropdownMobile');
+        
+        if (categoriesDropdown || categoriesDropdownMobile) {
+          setupCategoriesDropdown();
+          console.log('Categories dropdown setup successful (attempt', attempts, ')');
+        } else if (attempts < maxAttempts) {
+          // Elements not found yet, try again
+          setTimeout(trySetup, 200);
+        } else {
+          console.warn('Categories dropdown elements not found after', maxAttempts, 'attempts');
+          // Still try to load categories if menu containers exist
+          const menuContent = document.getElementById('categoriesMenuContent');
+          if (menuContent) {
+            setTimeout(loadCategoriesMenu, 500);
+          }
+        }
+      }
+      
+      trySetup();
+    }
+    
+    // Initialize when DOM is ready
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initCategories);
+    } else {
+      setTimeout(initCategories, 100);
+    }
+    
+    // Also try loading when header is inserted dynamically
+    const observer = new MutationObserver(function(mutations) {
+      mutations.forEach(function(mutation) {
+        if (mutation.addedNodes.length > 0) {
+          // Check if header was added
+          for (let node of mutation.addedNodes) {
+            if (node.nodeType === 1) { // Element node
+              if (node.id === 'header-placeholder' || 
+                  node.querySelector && node.querySelector('#categoriesMenuContent')) {
+                console.log('Header detected in DOM - setting up categories');
+                setTimeout(function() {
+                  setupCategoriesDropdown();
+                  if (!categoriesLoaded) {
+                    loadCategoriesMenu();
+                  }
+                }, 300);
+                break;
+              }
+            }
+          }
+        }
+      });
+    });
+    
+    observer.observe(document.body, {
+      childList: true,
+      subtree: true
+    });
+    
+    // Global function to manually trigger category load (can be called from anywhere)
+    window.loadCategoriesIfNeeded = function() {
+      if (!categoriesLoaded) {
+        loadCategoriesMenu();
+      }
+    };
+  })();
+</script>
+

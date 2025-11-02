@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Terms of Service - Mugarura Steel">
+  <title>Terms of Service | Mugarura Steel</title>
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom CSS -->
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <div id="header-placeholder"></div>
+  
+  <main id="main-content">
+    <div class="container my-5">
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Terms of Service</li>
+        </ol>
+      </nav>
+
+      <div class="row">
+        <div class="col-lg-10 mx-auto">
+          <h1 class="mb-4">Terms of Service</h1>
+          <p class="text-muted mb-4">Last updated: January 2024</p>
+          
+          <section class="mb-4">
+            <h3>1. Acceptance of Terms</h3>
+            <p>By accessing and using Mugarura Steel, you accept and agree to be bound by these Terms of Service.</p>
+          </section>
+          
+          <section class="mb-4">
+            <h3>2. Use of Website</h3>
+            <p>You agree to use our website only for lawful purposes and in accordance with these Terms. You must not use the website in any way that violates applicable laws or regulations.</p>
+          </section>
+          
+          <section class="mb-4">
+            <h3>3. Products and Pricing</h3>
+            <p>We reserve the right to change product prices and availability at any time. All prices are in RWF (Rwandan Franc) unless otherwise stated.</p>
+          </section>
+          
+          <section class="mb-4">
+            <h3>4. Orders and Payment</h3>
+            <p>By placing an order, you agree to provide accurate and complete information. Payment must be made at the time of order placement.</p>
+          </section>
+          
+          <section class="mb-4">
+            <h3>5. Shipping and Delivery</h3>
+            <p>Shipping times and costs are provided at checkout. We are not responsible for delays caused by shipping carriers.</p>
+          </section>
+          
+          <section class="mb-4">
+            <h3>6. Returns and Refunds</h3>
+            <p>Our return policy is outlined in our <a href="returns.html">Returns Policy</a>. All returns must comply with our return conditions.</p>
+          </section>
+          
+          <section class="mb-4">
+            <h3>7. Limitation of Liability</h3>
+            <p>Mugarura Steel shall not be liable for any indirect, incidental, or consequential damages arising from your use of our website or products.</p>
+          </section>
+          
+          <section class="mb-4">
+            <h3>8. Contact Information</h3>
+            <p>For questions about these Terms, please <a href="contact.html">contact us</a>.</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+  
+  <script>
+    fetch('partials/header.html')
+      .then(response => response.text())
+      .then(data => document.getElementById('header-placeholder').innerHTML = data)
+      .catch(err => console.error('Error loading header:', err));
+    
+    fetch('partials/footer.html')
+      .then(response => response.text())
+      .then(data => document.getElementById('footer-placeholder').innerHTML = data)
+      .catch(err => console.error('Error loading footer:', err));
+  </script>
+</body>
+</html>
+

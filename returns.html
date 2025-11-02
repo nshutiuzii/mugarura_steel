@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Returns & Refunds Policy - Mugarura Steel">
+  <title>Returns | Mugarura Steel</title>
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom CSS -->
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <div id="header-placeholder"></div>
+  
+  <main id="main-content">
+    <div class="container my-5">
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Returns</li>
+        </ol>
+      </nav>
+
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <h1 class="mb-4">Returns & Refunds</h1>
+          
+          <div class="alert alert-info">
+            <h5 class="alert-heading"><i class="fas fa-info-circle me-2"></i>30-Day Return Policy</h5>
+            <p class="mb-0">We offer a hassle-free 30-day return policy on most items. If you're not satisfied with your purchase, you can return it for a full refund or exchange.</p>
+          </div>
+          
+          <h3 class="mb-3 mt-5">Return Conditions</h3>
+          <ul class="list-group mb-4">
+            <li class="list-group-item"><i class="fas fa-check-circle text-success me-2"></i>Items must be returned within 30 days of delivery</li>
+            <li class="list-group-item"><i class="fas fa-check-circle text-success me-2"></i>Items must be in original condition with tags attached</li>
+            <li class="list-group-item"><i class="fas fa-check-circle text-success me-2"></i>Original packaging should be included if possible</li>
+            <li class="list-group-item"><i class="fas fa-check-circle text-success me-2"></i>Proof of purchase (order number) is required</li>
+          </ul>
+          
+          <h3 class="mb-3">How to Return</h3>
+          <div class="card mb-4">
+            <div class="card-body">
+              <ol class="mb-0">
+                <li class="mb-3">Log into your account and go to "My Orders"</li>
+                <li class="mb-3">Select the item you want to return</li>
+                <li class="mb-3">Click "Return Item" and fill out the return form</li>
+                <li class="mb-3">Print the return shipping label</li>
+                <li class="mb-3">Package the item securely and attach the label</li>
+                <li>Drop off at any authorized shipping location</li>
+              </ol>
+            </div>
+          </div>
+          
+          <h3 class="mb-3">Refund Process</h3>
+          <p>Once we receive your returned item and verify its condition:</p>
+          <ul>
+            <li>Refunds are processed within 5-7 business days</li>
+            <li>You'll receive an email confirmation when the refund is issued</li>
+            <li>Refunds are returned to your original payment method</li>
+            <li>Shipping costs are non-refundable unless the item was defective or incorrect</li>
+          </ul>
+          
+          <div class="card bg-light mt-4">
+            <div class="card-body">
+              <h5 class="card-title"><i class="fas fa-headset me-2"></i>Need Help?</h5>
+              <p class="card-text">If you have questions about returns or need assistance, please <a href="contact.html">contact our support team</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+  
+  <script>
+    fetch('partials/header.html')
+      .then(response => response.text())
+      .then(data => document.getElementById('header-placeholder').innerHTML = data)
+      .catch(err => console.error('Error loading header:', err));
+    
+    fetch('partials/footer.html')
+      .then(response => response.text())
+      .then(data => document.getElementById('footer-placeholder').innerHTML = data)
+      .catch(err => console.error('Error loading footer:', err));
+  </script>
+</body>
+</html>
+

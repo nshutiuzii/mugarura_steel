@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mugarura Steel - Engineering ecommerce platform specializing in steel, metals, and construction materials. Quality engineering solutions for professionals.">
+  <meta name="keywords" content="steel, metals, construction materials, engineering supplies, rebar, structural steel, stainless steel, welding equipment, hardware, fasteners">
+  <meta name="author" content="Mugarura Steel">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mugarura Steel - Engineering Materials & Steel Ecommerce">
+  <meta property="og:description" content="Premium steel, metals, and construction materials for engineering projects. Quality engineering supplies with fast delivery.">
+  <meta property="og:image" content="https://picsum.photos/1200/630">
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mugarura Steel - Engineering Materials & Steel Ecommerce">
+  <meta name="twitter:description" content="Premium steel, metals, and construction materials for engineering projects.">
+  <meta name="twitter:image" content="https://picsum.photos/1200/630">
+  
+  <title>Mugarura Steel - Engineering Materials & Steel Ecommerce | Metals & Construction Supplies</title>
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom CSS -->
+  <link href="assets/css/styles.css" rel="stylesheet">
+  
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+<body>
+  <!-- Include Header -->
+  <!-- In production, use a server-side include or templating engine -->
+  <!-- For static hosting, you may need to manually include or use a build tool -->
+  <div id="header-placeholder"></div>
+  
+  <!-- Main Content -->
+  <main id="main-content">
+    
+    <!-- Hero Carousel Section -->
+    <section class="hero-section mb-4" aria-label="Featured promotions">
+      <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://picsum.photos/1600/600?random=1" class="d-block w-100" alt="Premium Steel Collection - Structural Steel and Metals">
+            <div class="carousel-caption d-none d-md-block">
+              <h2 class="fw-bold mb-2">Premium Steel Collection</h2>
+              <p class="mb-3">High-quality structural steel and metals for your engineering projects. Trusted by professionals.</p>
+              <a href="category.html?cat=steel-structural" class="btn btn-primary">Shop Now</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/1600/600?random=2" class="d-block w-100" alt="Construction Materials - Rebar, Beams and Pipes">
+            <div class="carousel-caption d-none d-md-block">
+              <h2 class="fw-bold mb-2">Construction Materials</h2>
+              <p class="mb-3">Rebar, beams, pipes, and reinforcement materials for construction projects</p>
+              <a href="category.html?cat=construction-rebar" class="btn btn-primary">Explore</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/1600/600?random=3" class="d-block w-100" alt="Engineering Tools & Equipment - Welding and Cutting Tools">
+            <div class="carousel-caption d-none d-md-block">
+              <h2 class="fw-bold mb-2">Engineering Tools & Equipment</h2>
+              <p class="mb-3">Professional welding equipment, cutting tools, and machinery for engineering professionals</p>
+              <a href="category.html?cat=tools-welding" class="btn btn-primary">View Tools</a>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous slide">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next slide">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Trending Deals Section -->
+    <section class="trending-deals-section mb-5 py-4" aria-label="Trending deals">
+      <div class="container">
+        <div class="section-header mb-4">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div>
+              <h3 class="fw-bold mb-1" style="font-size: 1.5rem;">
+                <span class="text-primary me-2">🔥</span>Trending Steel Products
+              </h3>
+              <p class="text-muted small mb-0" style="font-size: 0.875rem;">Popular steel and metal products for your projects</p>
+            </div>
+            <a href="category.html?deal=daily" class="btn btn-outline-primary btn-sm">
+              View All <i class="fas fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+        <div class="row g-4" id="trending-products">
+          <!-- Products will be loaded from database -->
+          <div class="col-12 text-center py-3">
+            <i class="fas fa-spinner fa-spin"></i> Loading products...
+          </div>
+        </div>
+        
+        <!-- Keep static products as fallback -->
+        <div class="row g-4" id="static-trending-products" style="display: none;">
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=1" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=10" alt="Wireless Bluetooth Headphones - Premium quality with noise cancellation" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-danger position-absolute top-0 end-0 m-2">25% OFF</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="1">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(234)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=1" class="text-dark text-decoration-none">Wireless Bluetooth Headphones</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>TechBrand</span>
+                  <span class="separator">•</span>
+                  <span>Electronics</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="97500">RWF 97,500</span>
+                  <span class="text-muted text-decoration-line-through ms-2" data-original-rwf="130000">RWF 130,000</span>
+                  <span class="badge bg-success ms-2">Save 25%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 2 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=2" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=11" alt="Smart Watch Fitness Tracker - Advanced health monitoring features" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-success position-absolute top-0 end-0 m-2">NEW</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="2">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★★</span>
+                  <small class="text-muted ms-2">(189)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=2" class="text-dark text-decoration-none">Smart Watch Fitness Tracker</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>ElectroPro</span>
+                  <span class="separator">•</span>
+                  <span>Wearables</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="169000">RWF 169,000</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 3 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=3" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=12" alt="Portable Power Bank 20000mAh - Fast charging portable battery" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-danger position-absolute top-0 end-0 m-2">25% OFF</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="3">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(312)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=3" class="text-dark text-decoration-none">Portable Power Bank 20000mAh</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>PowerTech</span>
+                  <span class="separator">•</span>
+                  <span>Electronics</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="39000">RWF 39,000</span>
+                  <span class="text-muted text-decoration-line-through ms-2" data-original-rwf="52000">RWF 52,000</span>
+                  <span class="badge bg-success ms-2">Save 25%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 4 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=4" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=13" alt="Wireless Mouse Ergonomic Design - Comfortable wireless mouse" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="4">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★★</span>
+                  <small class="text-muted ms-2">(456)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=4" class="text-dark text-decoration-none">Wireless Mouse Ergonomic Design</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>LogiTech</span>
+                  <span class="separator">•</span>
+                  <span>Computer Accessories</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="26000">RWF 26,000</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 5 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=9" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=18" alt="Wireless Charging Pad - Fast charging stand" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-success position-absolute top-0 end-0 m-2">NEW</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="9">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(298)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=9" class="text-dark text-decoration-none">Wireless Charging Pad</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>TechBrand</span>
+                  <span class="separator">•</span>
+                  <span>Electronics</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="52000">RWF 52,000</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 6 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=10" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=19" alt="Bluetooth Speaker Portable - Waterproof wireless speaker" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-danger position-absolute top-0 end-0 m-2">30% OFF</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="10">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★★</span>
+                  <small class="text-muted ms-2">(567)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=10" class="text-dark text-decoration-none">Bluetooth Speaker Portable</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>AudioPro</span>
+                  <span class="separator">•</span>
+                  <span>Audio</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="78000">RWF 78,000</span>
+                  <span class="text-muted text-decoration-line-through ms-2" data-original-rwf="111000">RWF 111,000</span>
+                  <span class="badge bg-success ms-2">Save 30%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 7 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=11" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=20" alt="Tablet Pro 10 Inch - High performance tablet" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-warning position-absolute top-0 end-0 m-2">HOT</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="11">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(423)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=11" class="text-dark text-decoration-none">Tablet Pro 10 Inch Display</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>TechBrand</span>
+                  <span class="separator">•</span>
+                  <span>Tablets</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="584900">RWF 584,900</span>
+                  <span class="text-muted text-decoration-line-through ms-2" data-original-rwf="714900">RWF 714,900</span>
+                  <span class="badge bg-success ms-2">Save 18%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 8 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=12" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=21" alt="Gaming Headset RGB - Premium gaming headset" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-danger position-absolute top-0 end-0 m-2">20% OFF</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="12">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★★</span>
+                  <small class="text-muted ms-2">(789)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=12" class="text-dark text-decoration-none">Gaming Headset RGB</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>GameTech</span>
+                  <span class="separator">•</span>
+                  <span>Gaming</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="104000">RWF 104,000</span>
+                  <span class="text-muted text-decoration-line-through ms-2" data-original-rwf="130000">RWF 130,000</span>
+                  <span class="badge bg-success ms-2">Save 20%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommended Products Section -->
+    <section class="recommended-section mb-5 py-4" aria-label="Recommended products">
+      <div class="container">
+        <div class="section-header mb-4">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div>
+              <h3 class="fw-bold mb-1" style="font-size: 1.5rem;">
+                <span class="text-primary me-2">⭐</span>Recommended Engineering Materials
+              </h3>
+              <p class="text-muted small mb-0" style="font-size: 0.875rem;">Premium engineering materials recommended for professionals</p>
+            </div>
+            <a href="category.html" class="btn btn-outline-primary btn-sm">
+              View All <i class="fas fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+        <div class="row g-4" id="recommended-products">
+          <!-- Products will be loaded from database -->
+          <div class="col-12 text-center py-3">
+            <i class="fas fa-spinner fa-spin"></i> Loading products...
+          </div>
+        </div>
+        
+        <!-- Static fallback (hidden) -->
+        <div class="row g-4" id="static-recommended-products" style="display: none;">
+          <!-- Product 5 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=5" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=14" alt="Laptop Stand Adjustable Height - Ergonomic aluminum stand" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="5">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(178)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=5" class="text-dark text-decoration-none">Laptop Stand Adjustable Height</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>ErgoDesk</span>
+                  <span class="separator">•</span>
+                  <span>Office</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="65000">RWF 65,000</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 6 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=6" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=15" alt="USB-C Hub 7-in-1 Adapter - Multi-port USB-C adapter" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-warning position-absolute top-0 end-0 m-2">HOT</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="6">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★★</span>
+                  <small class="text-muted ms-2">(267)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=6" class="text-dark text-decoration-none">USB-C Hub 7-in-1 Adapter</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>ConnectPro</span>
+                  <span class="separator">•</span>
+                  <span>Accessories</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="45500">RWF 45,500</span>
+                  <span class="text-muted text-decoration-line-through ms-2" data-original-rwf="65000">RWF 65,000</span>
+                  <span class="badge bg-success ms-2">Save 30%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 7 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=7" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=16" alt="Mechanical Keyboard RGB Backlit - Gaming mechanical keyboard" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="7">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(523)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=7" class="text-dark text-decoration-none">Mechanical Keyboard RGB Backlit</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>KeyMaster</span>
+                  <span class="separator">•</span>
+                  <span>Gaming</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="117000">RWF 117,000</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 8 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=8" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=17" alt="Webcam HD 1080p with Microphone - Professional webcam" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-danger position-absolute top-0 end-0 m-2">25% OFF</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="8">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(192)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=8" class="text-dark text-decoration-none">Webcam HD 1080p with Microphone</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>CamPro</span>
+                  <span class="separator">•</span>
+                  <span>Video</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="78000">RWF 78,000</span>
+                  <span class="text-muted text-decoration-line-through ms-2" data-original-rwf="104000">RWF 104,000</span>
+                  <span class="badge bg-success ms-2">Save 25%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 9 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=13" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=22" alt="SSD External 1TB - Fast external storage drive" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-success position-absolute top-0 end-0 m-2">NEW</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="13">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★★</span>
+                  <small class="text-muted ms-2">(345)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=13" class="text-dark text-decoration-none">SSD External 1TB</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>DataDrive</span>
+                  <span class="separator">•</span>
+                  <span>Storage</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="195000">RWF 195,000</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 10 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=14" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=23" alt="Monitor Stand Dual - Dual monitor mount stand" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="14">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(234)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=14" class="text-dark text-decoration-none">Monitor Stand Dual</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>ErgoDesk</span>
+                  <span class="separator">•</span>
+                  <span>Office</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="130000">RWF 130,000</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 11 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=15" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=24" alt="Cable Organizer - Desktop cable management" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-danger position-absolute top-0 end-0 m-2">15% OFF</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="15">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(156)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=15" class="text-dark text-decoration-none">Cable Organizer</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>OrganizePro</span>
+                  <span class="separator">•</span>
+                  <span>Accessories</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="22100">RWF 22,100</span>
+                  <span class="text-muted text-decoration-line-through ms-2" data-original-rwf="26000">RWF 26,000</span>
+                  <span class="badge bg-success ms-2">Save 15%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 12 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=16" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=25" alt="Desk Lamp LED - Adjustable LED desk lamp" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="16">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★★</span>
+                  <small class="text-muted ms-2">(412)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=16" class="text-dark text-decoration-none">Desk Lamp LED</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>LightPro</span>
+                  <span class="separator">•</span>
+                  <span>Home & Office</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold">RWF 45,500</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="bestsellers-section mb-5 py-4" aria-label="Best sellers">
+      <div class="container">
+        <div class="section-header mb-4">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div>
+              <h3 class="fw-bold mb-1" style="font-size: 1.5rem;">
+                <span class="text-primary me-2">🏆</span>Best Selling Materials
+              </h3>
+              <p class="text-muted small mb-0" style="font-size: 0.875rem;">Top-rated steel and construction materials</p>
+            </div>
+            <a href="category.html" class="btn btn-outline-primary btn-sm">
+              View All <i class="fas fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+        <div class="row g-4" id="bestsellers-products">
+          <!-- Products will be loaded from database -->
+          <div class="col-12 text-center py-3">
+            <i class="fas fa-spinner fa-spin"></i> Loading products...
+          </div>
+        </div>
+        
+        <!-- Static fallback (hidden) -->
+        <div class="row g-4" id="static-bestsellers-products" style="display: none;">
+          <!-- Product 13 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=17" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=26" alt="Smart Ring Fitness - Advanced health tracking ring" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-success position-absolute top-0 end-0 m-2">BEST</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="17">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★★</span>
+                  <small class="text-muted ms-2">(892)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=17" class="text-dark text-decoration-none">Smart Ring Fitness</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>HealthTech</span>
+                  <span class="separator">•</span>
+                  <span>Wearables</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="260000">RWF 260,000</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 14 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=18" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=27" alt="Wireless Earbuds Pro - Premium true wireless earbuds" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-danger position-absolute top-0 end-0 m-2">35% OFF</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="18">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★★</span>
+                  <small class="text-muted ms-2">(1,234)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=18" class="text-dark text-decoration-none">Wireless Earbuds Pro</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>AudioPro</span>
+                  <span class="separator">•</span>
+                  <span>Audio</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="143000">RWF 143,000</span>
+                  <span class="text-muted text-decoration-line-through ms-2" data-original-rwf="220000">RWF 220,000</span>
+                  <span class="badge bg-success ms-2">Save 35%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 15 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=19" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=28" alt="Smartphone Case Premium - Protective phone case" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="19">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(678)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=19" class="text-dark text-decoration-none">Smartphone Case Premium</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>ProtectPro</span>
+                  <span class="separator">•</span>
+                  <span>Accessories</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold">RWF 32,500</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 16 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=20" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=29" alt="Laptop Backpack - Professional laptop backpack" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-warning position-absolute top-0 end-0 m-2">HOT</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="20">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★★</span>
+                  <small class="text-muted ms-2">(534)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=20" class="text-dark text-decoration-none">Laptop Backpack</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>TravelPro</span>
+                  <span class="separator">•</span>
+                  <span>Bags</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold">RWF 97,500</span>
+                  <span class="text-muted text-decoration-line-through ms-2">RWF 117,000</span>
+                  <span class="badge bg-success ms-2">Save 17%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 17 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=21" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=30" alt="Smart TV 43 Inch - 4K Ultra HD Smart TV" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-danger position-absolute top-0 end-0 m-2">22% OFF</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="21">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(456)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=21" class="text-dark text-decoration-none">Smart TV 43 Inch 4K</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>ScreenPro</span>
+                  <span class="separator">•</span>
+                  <span>Electronics</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold">RWF 624,000</span>
+                  <span class="text-muted text-decoration-line-through ms-2">RWF 800,000</span>
+                  <span class="badge bg-success ms-2">Save 22%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 18 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=22" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=31" alt="Camera Action 4K - Waterproof action camera" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-success position-absolute top-0 end-0 m-2">NEW</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="22">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★★</span>
+                  <small class="text-muted ms-2">(789)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=22" class="text-dark text-decoration-none">Camera Action 4K</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>ActionCam</span>
+                  <span class="separator">•</span>
+                  <span>Cameras</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold">RWF 455,000</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 19 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=23" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=32" alt="Air Purifier HEPA - Home air purifier" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="23">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(234)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=23" class="text-dark text-decoration-none">Air Purifier HEPA</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>AirClean</span>
+                  <span class="separator">•</span>
+                  <span>Home</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold">RWF 325,000</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 20 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="product-card card h-100 shadow-sm border-0">
+              <div class="product-image-container position-relative overflow-hidden">
+                <a href="product.html?id=24" class="text-decoration-none">
+                  <img src="https://picsum.photos/300/300?random=33" alt="Smart Light Bulb RGB - Wi-Fi smart LED bulb" class="card-img-top product-image" loading="lazy">
+                </a>
+                <span class="badge bg-danger position-absolute top-0 end-0 m-2">18% OFF</span>
+                <span class="stock-status in-stock position-absolute top-0 start-0 m-2">
+                  <i class="fas fa-check-circle"></i> In Stock
+                </span>
+                <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-0 d-flex align-items-center justify-content-center">
+                  <div class="overlay-buttons">
+                    <button class="btn btn-light btn-sm quick-view-btn" type="button" aria-label="Quick view" data-product-id="1" data-product-title="Wireless Bluetooth Headphones" data-product-price="97500" data-product-original-price="130000" data-product-image="https://picsum.photos/300/300?random=10" data-product-brand="TechBrand" data-product-category="Electronics" data-product-rating="4" data-product-reviews="234" data-product-badge="25% OFF">
+                      <i class="fas fa-eye me-1"></i> Quick View
+                    </button>
+                    <button class="btn btn-primary btn-sm add-to-cart-btn" type="button" data-product-id="24">
+                      <i class="fas fa-shopping-cart me-1"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="product-rating mb-2">
+                  <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                  <small class="text-muted ms-2">(345)</small>
+                </div>
+                <h5 class="card-title product-title">
+                  <a href="product.html?id=24" class="text-dark text-decoration-none">Smart Light Bulb RGB</a>
+                </h5>
+                <div class="product-meta mb-2">
+                  <span>SmartHome</span>
+                  <span class="separator">•</span>
+                  <span>Smart Home</span>
+                </div>
+                <div class="product-price mt-auto">
+                  <span class="h5 text-primary fw-bold" data-original-rwf="52000">RWF 52,000</span>
+                  <span class="text-muted text-decoration-line-through ms-2">RWF 63,500</span>
+                  <span class="badge bg-success ms-2">Save 18%</span>
+                </div>
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Quick View Modal -->
+  <div class="modal fade" id="quickViewModal" tabindex="-1" aria-labelledby="quickViewModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold" id="quickViewModalLabel">Quick View</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="row g-4">
+            <!-- Product Image -->
+            <div class="col-md-6">
+              <div class="position-relative">
+                <img id="quickViewImage" src="" alt="" class="img-fluid rounded" style="width: 100%; max-height: 500px; object-fit: cover;">
+                <span id="quickViewBadge" class="badge position-absolute top-0 start-0 m-2" style="display: none;"></span>
+              </div>
+            </div>
+            
+            <!-- Product Details -->
+            <div class="col-md-6">
+              <div id="quickViewStock" class="mb-2"></div>
+              <h4 id="quickViewTitle" class="fw-bold mb-3"></h4>
+              <div id="quickViewRating" class="mb-3"></div>
+              <div id="quickViewMeta" class="text-muted small mb-3"></div>
+              
+              <div id="quickViewPrice" class="mb-4"></div>
+              
+              <div id="quickViewShipping" class="mb-4">
+                <div class="free-shipping-badge">
+                  <i class="fas fa-truck"></i> Free Shipping
+                </div>
+              </div>
+              
+              <div class="d-grid gap-2">
+                <button type="button" class="btn btn-primary btn-lg add-to-cart-quickview" id="quickViewAddToCart">
+                  <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                </button>
+                <a href="#" id="quickViewViewFull" class="btn btn-outline-primary">
+                  <i class="fas fa-eye me-2"></i>View Full Details
+                </a>
+              </div>
+              
+              <div class="mt-4 pt-4 border-top">
+                <div class="d-flex gap-3 justify-content-center">
+                  <button type="button" class="btn btn-link text-dark text-decoration-none" id="quickViewWishlist">
+                    <i class="far fa-heart me-1"></i>Add to Wishlist
+                  </button>
+                  <button type="button" class="btn btn-link text-dark text-decoration-none">
+                    <i class="fas fa-share-alt me-1"></i>Share
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Include Footer -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Cart and Wishlist Management JS -->
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/wishlist.js"></script>
+  
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/products.js"></script>
+  
+  <!-- Include partials (for static hosting, you may need a build tool or manual inclusion) -->
+  <script src="assets/js/api.js"></script>
+  <script>
+    // Simple client-side include for static hosting
+    // In production, use server-side includes or a templating engine
+    fetch('partials/header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('header-placeholder').innerHTML = data;
+        // Update cart and wishlist counts after header loads
+        if (typeof CartManager !== 'undefined') {
+          CartManager.updateCartCount();
+        }
+        if (typeof WishlistManager !== 'undefined') {
+          WishlistManager.updateWishlistCount();
+        }
+      })
+      .catch(err => console.error('Error loading header:', err));
+    
+    fetch('partials/footer.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('footer-placeholder').innerHTML = data;
+      })
+      .catch(err => console.error('Error loading footer:', err));
+    
+    // Load products from database on page load
+    document.addEventListener('DOMContentLoaded', async function() {
+      // Load trending products (products with badge='trending' or fallback to featured)
+      await loadProducts('trending-products', { limit: 8, badge: 'trending' });
+      
+      // Load recommended products (products with badge='recommended' or fallback to recent)
+      await loadProducts('recommended-products', { limit: 8, badge: 'recommended' });
+      
+      // Load best sellers (products with badge='bestselling' or fallback to top rated)
+      await loadProducts('bestsellers-products', { limit: 8, badge: 'bestselling' });
+      
+      // Currency Conversion - Apply on page load
+      // Wait a bit for header to load and initialize
+      setTimeout(function() {
+        const savedCountry = localStorage.getItem('selectedCountry');
+        if (savedCountry) {
+          try {
+            const countryData = JSON.parse(savedCountry);
+            // Trigger currency conversion by dispatching event
+            window.dispatchEvent(new CustomEvent('currencyChanged', { detail: { code: countryData.code } }));
+          } catch (e) {}
+        }
+      }, 500);
+      
+      // Listen for currency changes
+      window.addEventListener('currencyChanged', function(e) {
+        // Re-convert all prices
+        setTimeout(function() {
+          const currencyRates = {
+            'RW': { code: 'RWF', symbol: 'RWF', rate: 1 },
+            'KE': { code: 'KES', symbol: 'KES', rate: 0.12 },
+            'TZ': { code: 'TZS', symbol: 'TZS', rate: 0.045 },
+            'UG': { code: 'UGX', symbol: 'UGX', rate: 0.027 },
+            'ZA': { code: 'ZAR', symbol: 'R', rate: 0.0072 },
+            'NG': { code: 'NGN', symbol: '₦', rate: 0.0065 },
+            'GH': { code: 'GHS', symbol: '₵', rate: 0.0052 },
+            'ET': { code: 'ETB', symbol: 'Br', rate: 0.014 },
+            'US': { code: 'USD', symbol: '$', rate: 0.00081 },
+            'GB': { code: 'GBP', symbol: '£', rate: 0.00063 },
+            'AE': { code: 'AED', symbol: 'AED', rate: 0.0030 },
+            'IN': { code: 'INR', symbol: '₹', rate: 0.067 },
+            'CN': { code: 'CNY', symbol: '¥', rate: 0.0058 }
+          };
+          
+          const currency = currencyRates[e.detail.code] || currencyRates['RW'];
+          
+          // Convert all product prices
+          document.querySelectorAll('.product-price .h5').forEach(priceEl => {
+            const priceText = priceEl.textContent.replace(/[^\d]/g, '');
+            if (priceText && !priceEl.hasAttribute('data-original-rwf')) {
+              const originalPrice = parseInt(priceText);
+              priceEl.setAttribute('data-original-rwf', originalPrice);
+            }
+            if (priceEl.hasAttribute('data-original-rwf')) {
+              const originalPrice = parseInt(priceEl.getAttribute('data-original-rwf'));
+              const converted = originalPrice * currency.rate;
+              let formatted;
+              if (currency.symbol === '$' || currency.symbol === '£' || currency.symbol === '₹' || currency.symbol === '¥') {
+                formatted = `${currency.symbol}${converted.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+              } else if (currency.symbol === 'R') {
+                formatted = `${currency.symbol}${converted.toLocaleString('en-ZA', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+              } else {
+                formatted = `${currency.code} ${Math.round(converted).toLocaleString()}`;
+              }
+              priceEl.textContent = formatted;
+            }
+          });
+          
+          // Convert strikethrough prices
+          document.querySelectorAll('.product-price .text-decoration-line-through').forEach(priceEl => {
+            const priceText = priceEl.textContent.replace(/[^\d]/g, '');
+            if (priceText && !priceEl.hasAttribute('data-original-rwf')) {
+              const originalPrice = parseInt(priceText);
+              priceEl.setAttribute('data-original-rwf', originalPrice);
+            }
+            if (priceEl.hasAttribute('data-original-rwf')) {
+              const originalPrice = parseInt(priceEl.getAttribute('data-original-rwf'));
+              const converted = originalPrice * currency.rate;
+              let formatted;
+              if (currency.symbol === '$' || currency.symbol === '£' || currency.symbol === '₹' || currency.symbol === '¥') {
+                formatted = `${currency.symbol}${converted.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+              } else if (currency.symbol === 'R') {
+                formatted = `${currency.symbol}${converted.toLocaleString('en-ZA', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+              } else {
+                formatted = `${currency.code} ${Math.round(converted).toLocaleString()}`;
+              }
+              priceEl.textContent = formatted;
+            }
+          });
+        }, 100);
+      });
+    });
+    
+    // Make initializeQuickView available globally
+    window.initializeQuickView = function() {
+      const quickViewBtns = document.querySelectorAll('.quick-view-btn');
+      const quickViewModalElement = document.getElementById('quickViewModal');
+      if (!quickViewModalElement) return;
+      
+      const quickViewModal = new bootstrap.Modal(quickViewModalElement);
+      
+      // Remove existing listeners to avoid duplicates
+      quickViewBtns.forEach(btn => {
+        const newBtn = btn.cloneNode(true);
+        btn.parentNode.replaceChild(newBtn, btn);
+      });
+      
+      document.querySelectorAll('.quick-view-btn').forEach(btn => {
+        btn.addEventListener('click', async function() {
+          const productId = this.getAttribute('data-product-id');
+          
+          if (!productId) {
+            console.error('Product ID not found');
+            return;
+          }
+
+          // Show loading state
+          document.getElementById('quickViewImage').src = '';
+          document.getElementById('quickViewTitle').textContent = 'Loading...';
+          document.getElementById('quickViewPrice').innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
+          quickViewModal.show();
+
+          try {
+            // Fetch product data from API
+            const response = await apiClient.getProduct(productId);
+            
+            if (response.success && response.data) {
+              const product = response.data;
+              
+              // Get primary image or first image
+              let primaryImage = '';
+              let images = product.images || [];
+              if (images.length > 0) {
+                const primaryImg = images.find(img => img.is_primary) || images[0];
+                primaryImage = primaryImg.image_url.startsWith('http') ? primaryImg.image_url : primaryImg.image_url;
+              } else if (product.primary_image) {
+                primaryImage = product.primary_image.startsWith('http') ? product.primary_image : product.primary_image;
+              } else {
+                primaryImage = 'https://via.placeholder.com/500/cccccc/999999?text=No+Image';
+              }
+
+              // Rating
+              const rating = Math.round(product.rating || 0);
+              const fullStars = '★'.repeat(rating);
+              const emptyStars = '★'.repeat(5 - rating);
+              
+              // Badge
+              let badge = '';
+              if (product.product_badge) {
+                const badgeConfig = {
+                  'trending': { text: '🔥 Trending', class: 'bg-danger' },
+                  'recommended': { text: '⭐ Recommended', class: 'bg-success' },
+                  'bestselling': { text: '🏆 Best Selling', class: 'bg-warning' }
+                };
+                const badgeInfo = badgeConfig[product.product_badge];
+                if (badgeInfo) {
+                  badge = badgeInfo.text;
+                }
+              }
+
+              // Populate modal with product data
+              document.getElementById('quickViewImage').src = primaryImage;
+              document.getElementById('quickViewImage').alt = product.title;
+              document.getElementById('quickViewTitle').textContent = product.title;
+              
+              // Rating
+              const ratingElement = document.getElementById('quickViewRating');
+              ratingElement.innerHTML = `
+                <span class="star-fill">${fullStars}</span>
+                <span class="star-empty">${emptyStars}</span>
+                <small class="text-muted ms-2">(${product.review_count || 0})</small>
+              `;
+              
+              // Meta (Brand/Category)
+              document.getElementById('quickViewMeta').innerHTML = `
+                ${product.brand_name ? `<span>${product.brand_name}</span>` : ''}
+                ${product.brand_name && product.category_name ? '<span class="separator">•</span>' : ''}
+                ${product.category_name ? `<span>${product.category_name}</span>` : ''}
+              `;
+              
+              // Price - with currency conversion
+              const priceElement = document.getElementById('quickViewPrice');
+              const savedCountry = localStorage.getItem('selectedCountry');
+              let countryCode = 'RW';
+              if (savedCountry) {
+                try {
+                  const countryData = JSON.parse(savedCountry);
+                  countryCode = countryData.code || 'RW';
+                } catch (e) {}
+              }
+              
+              // Get currency conversion function
+              function convertPrice(rwfPrice, code) {
+                const rates = {
+                  'RW': { code: 'RWF', symbol: 'RWF', rate: 1 },
+                  'KE': { code: 'KES', symbol: 'KES', rate: 0.12 },
+                  'TZ': { code: 'TZS', symbol: 'TZS', rate: 0.045 },
+                  'UG': { code: 'UGX', symbol: 'UGX', rate: 0.027 },
+                  'ZA': { code: 'ZAR', symbol: 'R', rate: 0.0072 },
+                  'NG': { code: 'NGN', symbol: '₦', rate: 0.0065 },
+                  'GH': { code: 'GHS', symbol: '₵', rate: 0.0052 },
+                  'ET': { code: 'ETB', symbol: 'Br', rate: 0.014 },
+                  'US': { code: 'USD', symbol: '$', rate: 0.00081 },
+                  'GB': { code: 'GBP', symbol: '£', rate: 0.00063 },
+                  'AE': { code: 'AED', symbol: 'AED', rate: 0.0030 },
+                  'IN': { code: 'INR', symbol: '₹', rate: 0.067 },
+                  'CN': { code: 'CNY', symbol: '¥', rate: 0.0058 }
+                };
+                const currency = rates[code] || rates['RW'];
+                const converted = rwfPrice * currency.rate;
+                
+                if (currency.symbol === '$' || currency.symbol === '£' || currency.symbol === '₹' || currency.symbol === '¥') {
+                  return `${currency.symbol}${converted.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+                } else if (currency.symbol === 'R') {
+                  return `${currency.symbol}${converted.toLocaleString('en-ZA', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+                } else {
+                  return `${currency.code} ${Math.round(converted).toLocaleString()}`;
+                }
+              }
+              
+              const priceRWF = Math.round(product.price);
+              const comparePriceRWF = product.compare_price ? Math.round(product.compare_price) : null;
+              
+              if (comparePriceRWF && comparePriceRWF > priceRWF) {
+                const discount = Math.round((1 - priceRWF / comparePriceRWF) * 100);
+                priceElement.innerHTML = `
+                  <div class="d-flex align-items-baseline flex-wrap gap-2">
+                    <span class="h4 text-primary fw-bold">${convertPrice(priceRWF, countryCode)}</span>
+                    <span class="text-muted text-decoration-line-through">${convertPrice(comparePriceRWF, countryCode)}</span>
+                    <span class="badge bg-success">Save ${discount}%</span>
+                  </div>
+                `;
+              } else {
+                priceElement.innerHTML = `
+                  <span class="h4 text-primary fw-bold">${convertPrice(priceRWF, countryCode)}</span>
+                `;
+              }
+              
+              // Badge
+              if (badge) {
+                const badgeElement = document.getElementById('quickViewBadge');
+                badgeElement.textContent = badge;
+                badgeElement.className = `badge ${badgeConfig[product.product_badge].class} position-absolute top-0 start-0 m-2`;
+                badgeElement.style.display = 'block';
+              } else {
+                document.getElementById('quickViewBadge').style.display = 'none';
+              }
+              
+              // Stock status
+              const stockStatus = product.stock_quantity > 0 ? 'in-stock' : 'out-of-stock';
+              const stockText = product.stock_quantity > 0 ? `In Stock (${product.stock_quantity} available)` : 'Out of Stock';
+              document.getElementById('quickViewStock').innerHTML = `
+                <span class="stock-status ${stockStatus}">
+                  <i class="fas fa-${product.stock_quantity > 0 ? 'check' : 'times'}-circle"></i> ${stockText}
+                </span>
+              `;
+              
+              // View Full Details Link
+              document.getElementById('quickViewViewFull').href = `product.html?id=${product.id}`;
+              
+              // Add to Cart button
+              const addToCartBtn = document.getElementById('quickViewAddToCart');
+              addToCartBtn.setAttribute('data-product-id', product.id);
+              if (product.stock_quantity <= 0) {
+                addToCartBtn.disabled = true;
+                addToCartBtn.textContent = 'Out of Stock';
+              } else {
+                addToCartBtn.disabled = false;
+                addToCartBtn.innerHTML = '<i class="fas fa-shopping-cart me-2"></i>Add to Cart';
+              }
+            } else {
+              document.getElementById('quickViewTitle').textContent = 'Product not found';
+            }
+          } catch (error) {
+            console.error('Error loading product for quick view:', error);
+            document.getElementById('quickViewTitle').textContent = 'Error loading product';
+          }
+        });
+      });
+    };
+    
+    // Initialize quick view on page load
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof window.initializeQuickView === 'function') {
+        window.initializeQuickView();
+      }
+      
+      // Re-initialize after products are loaded dynamically
+      if (typeof loadProducts === 'function') {
+        const originalLoadProducts = loadProducts;
+        window.loadProducts = async function(...args) {
+          await originalLoadProducts.apply(this, args);
+          setTimeout(() => {
+            if (typeof window.initializeQuickView === 'function') {
+              window.initializeQuickView();
+            }
+          }, 100);
+        };
+      }
+    });
+    
+    // Add to cart from quick view (event delegation)
+    document.addEventListener('click', function(e) {
+      if (e.target.closest('#quickViewAddToCart')) {
+        e.preventDefault();
+        const btn = e.target.closest('#quickViewAddToCart');
+        const productId = btn.getAttribute('data-product-id');
+        if (productId && typeof CartManager !== 'undefined') {
+          const quantityInput = document.querySelector('#quickViewModal #quantity');
+          const quantity = quantityInput ? parseInt(quantityInput.value) || 1 : 1;
+          
+          CartManager.addToCart(productId, quantity).then(result => {
+            if (result.success) {
+              const quickViewModalElement = document.getElementById('quickViewModal');
+              if (quickViewModalElement) {
+                const quickViewModal = bootstrap.Modal.getInstance(quickViewModalElement);
+                if (quickViewModal) {
+                  setTimeout(() => quickViewModal.hide(), 500);
+                }
+              }
+            }
+          });
+        }
+      }
+    });
+  </script>
+</body>
+</html>
+

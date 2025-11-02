@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My Account - View orders, manage settings, and update your profile.">
+  <title>My Account | Mugarura Steel</title>
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom CSS -->
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <div id="header-placeholder"></div>
+  
+  <main id="main-content">
+    <div class="container my-4">
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">My Account</li>
+        </ol>
+      </nav>
+
+      <h1 class="mb-4">My Account</h1>
+
+      <div class="row">
+        <!-- Account Sidebar -->
+        <aside class="col-lg-3 mb-4 mb-lg-0">
+          <div class="list-group">
+            <a href="#orders" class="list-group-item list-group-item-action active" data-bs-toggle="tab" data-bs-target="#orders" role="tab">
+              My Orders
+            </a>
+            <a href="#wishlist" class="list-group-item list-group-item-action" data-bs-toggle="tab" data-bs-target="#wishlist" role="tab">
+              Wishlist
+            </a>
+            <a href="#addresses" class="list-group-item list-group-item-action" data-bs-toggle="tab" data-bs-target="#addresses" role="tab">
+              Addresses
+            </a>
+            <a href="#settings" class="list-group-item list-group-item-action" data-bs-toggle="tab" data-bs-target="#settings" role="tab">
+              Account Settings
+            </a>
+            <a href="#payments" class="list-group-item list-group-item-action" data-bs-toggle="tab" data-bs-target="#payments" role="tab">
+              Payment Methods
+            </a>
+          </div>
+        </aside>
+
+        <!-- Account Content -->
+        <div class="col-lg-9">
+          <div class="tab-content">
+            <!-- Orders Tab -->
+            <div class="tab-pane fade show active" id="orders" role="tabpanel">
+              <div class="card">
+                <div class="card-header bg-white">
+                  <h5 class="mb-0">Order History</h5>
+                </div>
+                <div class="card-body">
+                  
+                  <!-- Order 1 -->
+                  <div class="order-item border-bottom pb-3 mb-3">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                      <div>
+                        <h6 class="mb-1">Order #ORD-2024-001234</h6>
+                        <small class="text-muted">Placed on January 15, 2024</small>
+                      </div>
+                      <div class="text-end">
+                        <span class="badge bg-success">Delivered</span>
+                        <div class="mt-1">
+                          <strong>RWF 645,801</strong>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row mt-3">
+                      <div class="col-md-2">
+                        <img src="https://picsum.photos/80/80?random=50" alt="Wireless Bluetooth Headphones" class="img-fluid rounded">
+                      </div>
+                      <div class="col-md-2">
+                        <img src="https://picsum.photos/80/80?random=51" alt="Smart Watch" class="img-fluid rounded">
+                      </div>
+                      <div class="col-md-8">
+                        <p class="mb-1"><strong>2 items</strong></p>
+                        <p class="text-muted small mb-2">Wireless Bluetooth Headphones Pro (x2), Smart Watch Series 8</p>
+                        <div class="btn-group btn-group-sm">
+                          <button class="btn btn-outline-primary" type="button">View Details</button>
+                          <button class="btn btn-outline-secondary" type="button">Reorder</button>
+                          <button class="btn btn-outline-secondary" type="button">Track Package</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Order 2 -->
+                  <div class="order-item border-bottom pb-3 mb-3">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                      <div>
+                        <h6 class="mb-1">Order #ORD-2024-001189</h6>
+                        <small class="text-muted">Placed on January 8, 2024</small>
+                      </div>
+                      <div class="text-end">
+                        <span class="badge bg-warning">Processing</span>
+                        <div class="mt-1">
+                          <strong>RWF 390,000</strong>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row mt-3">
+                      <div class="col-md-2">
+                        <img src="https://picsum.photos/80/80?random=52" alt="Laptop Stand" class="img-fluid rounded">
+                      </div>
+                      <div class="col-md-10">
+                        <p class="mb-1"><strong>1 item</strong></p>
+                        <p class="text-muted small mb-2">Laptop Stand Adjustable Height</p>
+                        <div class="btn-group btn-group-sm">
+                          <button class="btn btn-outline-primary" type="button">View Details</button>
+                          <button class="btn btn-outline-secondary" type="button">Cancel Order</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Order 3 -->
+                  <div class="order-item">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                      <div>
+                        <h6 class="mb-1">Order #ORD-2023-009876</h6>
+                        <small class="text-muted">Placed on December 20, 2023</small>
+                      </div>
+                      <div class="text-end">
+                        <span class="badge bg-success">Delivered</span>
+                        <div class="mt-1">
+                          <strong>RWF 169,000</strong>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row mt-3">
+                      <div class="col-md-2">
+                        <img src="https://picsum.photos/80/80?random=53" alt="Wireless Earbuds" class="img-fluid rounded">
+                      </div>
+                      <div class="col-md-10">
+                        <p class="mb-1"><strong>1 item</strong></p>
+                        <p class="text-muted small mb-2">Wireless Earbuds Pro Noise Canceling</p>
+                        <div class="btn-group btn-group-sm">
+                          <button class="btn btn-outline-primary" type="button">View Details</button>
+                          <button class="btn btn-outline-secondary" type="button">Reorder</button>
+                          <button class="btn btn-outline-secondary" type="button">Return</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Pagination -->
+                  <nav aria-label="Orders pagination" class="mt-4">
+                    <ul class="pagination justify-content-center">
+                      <li class="page-item disabled">
+                        <a class="page-link" href="#" tabindex="-1">Previous</a>
+                      </li>
+                      <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                      <li class="page-item"><a class="page-link" href="#">2</a></li>
+                      <li class="page-item"><a class="page-link" href="#">3</a></li>
+                      <li class="page-item">
+                        <a class="page-link" href="#">Next</a>
+                      </li>
+                    </ul>
+                  </nav>
+                </div>
+              </div>
+            </div>
+
+            <!-- Wishlist Tab -->
+            <div class="tab-pane fade" id="wishlist" role="tabpanel">
+              <div class="card">
+                <div class="card-header bg-white">
+                  <h5 class="mb-0">My Wishlist</h5>
+                </div>
+                <div class="card-body">
+                  <div class="row g-4" id="wishlistItems">
+                    <!-- Wishlist items will be loaded dynamically -->
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Addresses Tab -->
+            <div class="tab-pane fade" id="addresses" role="tabpanel">
+              <div class="card">
+                <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                  <h5 class="mb-0">Saved Addresses</h5>
+                  <button class="btn btn-primary btn-sm" type="button">Add New Address</button>
+                </div>
+                <div class="card-body">
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <div class="border p-3 rounded">
+                        <div class="d-flex justify-content-between mb-2">
+                          <strong>Home Address</strong>
+                          <div>
+                            <button class="btn btn-sm btn-link">Edit</button>
+                            <button class="btn btn-sm btn-link text-danger">Delete</button>
+                          </div>
+                        </div>
+                        <p class="mb-0">
+                          John Doe<br>
+                          123 Main Street<br>
+                          Los Angeles, CA 90001<br>
+                          United States<br>
+                          Phone: (555) 123-4567
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Settings Tab -->
+            <div class="tab-pane fade" id="settings" role="tabpanel">
+              <div class="card">
+                <div class="card-header bg-white">
+                  <h5 class="mb-0">Account Settings</h5>
+                </div>
+                <div class="card-body">
+                  <form>
+                    <h6 class="mb-3">Personal Information</h6>
+                    <div class="row g-3 mb-4">
+                      <div class="col-md-6">
+                        <label for="settingsFirstName" class="form-label">First Name</label>
+                        <input type="text" class="form-control" id="settingsFirstName" value="John">
+                      </div>
+                      <div class="col-md-6">
+                        <label for="settingsLastName" class="form-label">Last Name</label>
+                        <input type="text" class="form-control" id="settingsLastName" value="Doe">
+                      </div>
+                      <div class="col-12">
+                        <label for="settingsEmail" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="settingsEmail" value="john.doe@example.com">
+                      </div>
+                      <div class="col-12">
+                        <label for="settingsPhone" class="form-label">Phone</label>
+                        <input type="tel" class="form-control" id="settingsPhone" value="(555) 123-4567">
+                      </div>
+                    </div>
+
+                    <h6 class="mb-3">Change Password</h6>
+                    <div class="row g-3 mb-4">
+                      <div class="col-12">
+                        <label for="currentPassword" class="form-label">Current Password</label>
+                        <input type="password" class="form-control" id="currentPassword">
+                      </div>
+                      <div class="col-md-6">
+                        <label for="newPassword" class="form-label">New Password</label>
+                        <input type="password" class="form-control" id="newPassword">
+                      </div>
+                      <div class="col-md-6">
+                        <label for="confirmPassword" class="form-label">Confirm New Password</label>
+                        <input type="password" class="form-control" id="confirmPassword">
+                      </div>
+                    </div>
+
+                    <h6 class="mb-3">Preferences</h6>
+                    <div class="mb-3">
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="emailNotifications" checked>
+                        <label class="form-check-label" for="emailNotifications">
+                          Email notifications for orders and promotions
+                        </label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="smsNotifications">
+                        <label class="form-check-label" for="smsNotifications">
+                          SMS notifications for order updates
+                        </label>
+                      </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+
+            <!-- Payment Methods Tab -->
+            <div class="tab-pane fade" id="payments" role="tabpanel">
+              <div class="card">
+                <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                  <h5 class="mb-0">Payment Methods</h5>
+                  <button class="btn btn-primary btn-sm" type="button">Add Payment Method</button>
+                </div>
+                <div class="card-body">
+                  <div class="border p-3 rounded mb-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <strong>Visa •••• •••• •••• 1234</strong>
+                        <p class="text-muted small mb-0">Expires 12/25</p>
+                      </div>
+                      <div>
+                        <button class="btn btn-sm btn-link">Edit</button>
+                        <button class="btn btn-sm btn-link text-danger">Delete</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Cart and Wishlist Management JS -->
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/wishlist.js"></script>
+  
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+  
+  <script>
+    // Render wishlist when tab is shown
+    document.addEventListener('DOMContentLoaded', function() {
+      // Handle wishlist tab click
+      const wishlistTab = document.querySelector('a[data-bs-target="#wishlist"]');
+      if (wishlistTab) {
+        wishlistTab.addEventListener('shown.bs.tab', function() {
+          setTimeout(function() {
+            if (typeof renderWishlistPage === 'function') {
+              renderWishlistPage();
+            }
+          }, 100);
+        });
+        
+        // If wishlist tab is already active on load
+        if (wishlistTab.classList.contains('active')) {
+          setTimeout(function() {
+            if (typeof renderWishlistPage === 'function') {
+              renderWishlistPage();
+            }
+          }, 200);
+        }
+      }
+      
+      // Update cart and wishlist counts after header loads
+      fetch('partials/header.html')
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById('header-placeholder').innerHTML = data;
+          if (typeof CartManager !== 'undefined') {
+            CartManager.updateCartCount();
+          }
+          if (typeof WishlistManager !== 'undefined') {
+            WishlistManager.updateWishlistCount();
+          }
+        })
+        .catch(err => console.error('Error loading header:', err));
+      
+      fetch('partials/footer.html')
+        .then(response => response.text())
+        .then(data => document.getElementById('footer-placeholder').innerHTML = data)
+        .catch(err => console.error('Error loading footer:', err));
+    });
+  </script>
+</body>
+</html>
+

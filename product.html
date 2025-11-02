@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Product detail page. View full product information, images, reviews, and add to cart.">
+  <title>Product Name | Mugarura Steel</title>
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom CSS -->
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <div id="header-placeholder"></div>
+  
+  <main id="main-content">
+    <div class="container my-4">
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="category.html">Electronics</a></li>
+          <li class="breadcrumb-item"><a href="category.html">Phones & Accessories</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Wireless Bluetooth Headphones</li>
+        </ol>
+      </nav>
+
+      <div class="row g-4">
+        <!-- Product Images -->
+        <div class="col-md-6">
+          <!-- Main Image -->
+          <div class="product-gallery-main mb-3">
+            <img 
+              src="https://picsum.photos/600/600?random=30" 
+              alt="Wireless Bluetooth Headphones - Main view" 
+              id="mainProductImage"
+              class="img-fluid rounded"
+            >
+          </div>
+          
+          <!-- Thumbnail Gallery -->
+          <div class="product-gallery-thumbnails d-flex gap-2">
+            <img 
+              src="https://picsum.photos/100/100?random=30" 
+              alt="Product view 1" 
+              class="img-thumbnail active"
+              style="cursor: pointer; width: 80px; height: 80px; object-fit: cover;"
+            >
+            <img 
+              src="https://picsum.photos/100/100?random=31" 
+              alt="Product view 2" 
+              class="img-thumbnail"
+              style="cursor: pointer; width: 80px; height: 80px; object-fit: cover;"
+            >
+            <img 
+              src="https://picsum.photos/100/100?random=32" 
+              alt="Product view 3" 
+              class="img-thumbnail"
+              style="cursor: pointer; width: 80px; height: 80px; object-fit: cover;"
+            >
+            <img 
+              src="https://picsum.photos/100/100?random=33" 
+              alt="Product view 4" 
+              class="img-thumbnail"
+              style="cursor: pointer; width: 80px; height: 80px; object-fit: cover;"
+            >
+          </div>
+        </div>
+
+        <!-- Product Info -->
+        <div class="col-md-6">
+          <div class="product-info">
+            <!-- Brand & Rating -->
+            <div class="mb-2">
+              <span class="badge bg-secondary">TechBrand</span>
+              <div class="product-rating d-inline-block ms-2">
+                <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                <a href="#reviews" class="text-decoration-none ms-2">(234 reviews)</a>
+              </div>
+            </div>
+
+            <!-- Product Title -->
+            <h1 class="mb-3">Wireless Bluetooth Headphones Pro</h1>
+
+            <!-- Price -->
+            <div class="product-price mb-4">
+              <span class="h2 text-primary fw-bold">RWF 104,000</span>
+              <span class="text-muted text-decoration-line-through ms-2 fs-5">RWF 130,000</span>
+              <span class="badge bg-success ms-2">Save 20%</span>
+            </div>
+
+            <!-- Promo Badge -->
+            <div class="alert alert-info d-flex align-items-center mb-4">
+              <span class="me-2">🎁</span>
+              <small>Buy 2 Get 1 Free - Limited Time Offer</small>
+            </div>
+
+            <!-- Product Description -->
+            <div class="product-description mb-4">
+              <h5>Description</h5>
+              <p>
+                Experience premium sound quality with our Wireless Bluetooth Headphones Pro. 
+                Featuring active noise cancellation, 30-hour battery life, and premium comfort 
+                design. Perfect for travel, work, or daily commutes.
+              </p>
+              <ul>
+                <li>Active Noise Cancellation technology</li>
+                <li>30-hour battery life with quick charge (10 min = 3 hours)</li>
+                <li>Premium memory foam ear cushions</li>
+                <li>Bluetooth 5.0 with multi-device pairing</li>
+                <li>Built-in microphone for calls</li>
+              </ul>
+            </div>
+
+            <!-- Variants (Size/Color) -->
+            <div class="product-variants mb-4">
+              <div class="mb-3">
+                <label for="colorSelect" class="form-label fw-semibold">Color:</label>
+                <div class="btn-group" role="group" aria-label="Color selection">
+                  <input type="radio" class="btn-check" name="color" id="color-black" value="black" checked>
+                  <label class="btn btn-outline-dark" for="color-black">Black</label>
+                  
+                  <input type="radio" class="btn-check" name="color" id="color-white" value="white">
+                  <label class="btn btn-outline-secondary" for="color-white">White</label>
+                  
+                  <input type="radio" class="btn-check" name="color" id="color-blue" value="blue">
+                  <label class="btn btn-outline-primary" for="color-blue">Blue</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quantity Selector -->
+            <div class="quantity-selector mb-4">
+              <label for="quantity" class="form-label fw-semibold me-3">Quantity:</label>
+              <div class="d-inline-flex align-items-center">
+                <button class="quantity-btn-minus" type="button" aria-label="Decrease quantity">−</button>
+                <input 
+                  type="number" 
+                  id="quantity" 
+                  name="quantity" 
+                  class="form-control text-center" 
+                  value="1" 
+                  min="1" 
+                  max="10"
+                  style="width: 80px;"
+                >
+                <button class="quantity-btn-plus" type="button" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+
+            <!-- Add to Cart & Buy Now Buttons -->
+            <div class="product-actions mb-4">
+              <button class="btn btn-primary btn-lg w-100 mb-2 add-to-cart-btn" type="button" data-product-id="1">
+                <span>🛒</span> Add to Cart
+              </button>
+              <button class="btn btn-outline-primary btn-lg w-100" type="button">
+                Buy Now
+              </button>
+            </div>
+
+            <!-- Shipping & Returns Info -->
+            <div class="shipping-info">
+              <div class="d-flex mb-2">
+                <span class="me-2">🚚</span>
+                <div>
+                  <strong>Free Shipping</strong> on orders over RWF 50,000
+                  <br>
+                  <small class="text-muted">Estimated delivery: 3-5 business days</small>
+                </div>
+              </div>
+              <div class="d-flex mb-2">
+                <span class="me-2">↩️</span>
+                <div>
+                  <strong>30-Day Returns</strong>
+                  <br>
+                  <small class="text-muted">Hassle-free returns within 30 days</small>
+                </div>
+              </div>
+              <div class="d-flex">
+                <span class="me-2">🔒</span>
+                <div>
+                  <strong>Secure Checkout</strong>
+                  <br>
+                  <small class="text-muted">Your payment information is secure</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Details Tabs -->
+      <div class="row mt-5">
+        <div class="col-12">
+          <ul class="nav nav-tabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="details-tab" data-bs-toggle="tab" data-bs-target="#details" type="button" role="tab">
+                Details
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="specs-tab" data-bs-toggle="tab" data-bs-target="#specs" type="button" role="tab">
+                Specifications
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button" role="tab">
+                Reviews (234)
+              </button>
+            </li>
+          </ul>
+          <div class="tab-content border border-top-0 p-4 mb-5" id="productTabsContent">
+            <!-- Details Tab -->
+            <div class="tab-pane fade show active" id="details" role="tabpanel">
+              <h5>Product Details</h5>
+              <p>
+                The Wireless Bluetooth Headphones Pro deliver exceptional audio quality with 
+                advanced noise cancellation technology. Designed for comfort during long listening 
+                sessions, these headphones feature premium materials and cutting-edge Bluetooth connectivity.
+              </p>
+              <h6>Key Features:</h6>
+              <ul>
+                <li>Advanced Active Noise Cancellation blocks out ambient noise</li>
+                <li>Premium sound drivers deliver crisp, clear audio</li>
+                <li>Comfortable over-ear design with memory foam padding</li>
+                <li>Long-lasting battery with fast charging capability</li>
+                <li>Seamless multi-device pairing</li>
+              </ul>
+            </div>
+            
+            <!-- Specifications Tab -->
+            <div class="tab-pane fade" id="specs" role="tabpanel">
+              <h5>Technical Specifications</h5>
+              <table class="table">
+                <tbody>
+                  <tr>
+                    <td><strong>Model</strong></td>
+                    <td>WBT-HP-PRO-2024</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Connectivity</strong></td>
+                    <td>Bluetooth 5.0, 3.5mm Jack</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Battery Life</strong></td>
+                    <td>30 hours (ANC off), 20 hours (ANC on)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Charging Time</strong></td>
+                    <td>2 hours (full), 10 minutes (3 hours playback)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Weight</strong></td>
+                    <td>285g</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Frequency Response</strong></td>
+                    <td>20Hz - 20kHz</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Impedance</strong></td>
+                    <td>32 Ohms</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            
+            <!-- Reviews Tab -->
+            <div class="tab-pane fade" id="reviews" role="tabpanel">
+              <h5>Customer Reviews</h5>
+              
+              <!-- Review Summary -->
+              <div class="row mb-4">
+                <div class="col-md-6">
+                  <div class="text-center p-4 bg-light rounded">
+                    <div class="display-4 fw-bold">4.5</div>
+                    <div class="mb-2">
+                      <span class="star-fill fs-4">★★★★</span><span class="star-empty fs-4">★</span>
+                    </div>
+                    <small class="text-muted">Based on 234 reviews</small>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="mb-2">
+                    <small>5 stars</small>
+                    <div class="progress" style="height: 10px;">
+                      <div class="progress-bar" role="progressbar" style="width: 60%"></div>
+                    </div>
+                    <small>60%</small>
+                  </div>
+                  <div class="mb-2">
+                    <small>4 stars</small>
+                    <div class="progress" style="height: 10px;">
+                      <div class="progress-bar" role="progressbar" style="width: 25%"></div>
+                    </div>
+                    <small>25%</small>
+                  </div>
+                  <div class="mb-2">
+                    <small>3 stars</small>
+                    <div class="progress" style="height: 10px;">
+                      <div class="progress-bar" role="progressbar" style="width: 10%"></div>
+                    </div>
+                    <small>10%</small>
+                  </div>
+                  <div class="mb-2">
+                    <small>2 stars</small>
+                    <div class="progress" style="height: 10px;">
+                      <div class="progress-bar" role="progressbar" style="width: 3%"></div>
+                    </div>
+                    <small>3%</small>
+                  </div>
+                  <div class="mb-2">
+                    <small>1 star</small>
+                    <div class="progress" style="height: 10px;">
+                      <div class="progress-bar" role="progressbar" style="width: 2%"></div>
+                    </div>
+                    <small>2%</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Individual Reviews -->
+              <div class="review-item border-bottom pb-3 mb-3">
+                <div class="d-flex justify-content-between mb-2">
+                  <div>
+                    <strong>John D.</strong>
+                    <div class="stars">
+                      <span class="star-fill">★★★★★</span>
+                    </div>
+                  </div>
+                  <small class="text-muted">2 days ago</small>
+                </div>
+                <p class="mb-0">Excellent sound quality and very comfortable to wear for extended periods. Battery life is impressive!</p>
+                <small class="text-muted">Verified Purchase</small>
+              </div>
+
+              <div class="review-item border-bottom pb-3 mb-3">
+                <div class="d-flex justify-content-between mb-2">
+                  <div>
+                    <strong>Sarah M.</strong>
+                    <div class="stars">
+                      <span class="star-fill">★★★★</span><span class="star-empty">★</span>
+                    </div>
+                  </div>
+                  <small class="text-muted">1 week ago</small>
+                </div>
+                <p class="mb-0">Great headphones overall. Noise cancellation works well. Only minor issue is the headband could be more adjustable.</p>
+                <small class="text-muted">Verified Purchase</small>
+              </div>
+
+              <div class="review-item border-bottom pb-3 mb-3">
+                <div class="d-flex justify-content-between mb-2">
+                  <div>
+                    <strong>Mike R.</strong>
+                    <div class="stars">
+                      <span class="star-fill">★★★★★</span>
+                    </div>
+                  </div>
+                  <small class="text-muted">2 weeks ago</small>
+                </div>
+                <p class="mb-0">Best purchase I've made this year! Sound is crystal clear and the build quality is excellent.</p>
+                <small class="text-muted">Verified Purchase</small>
+              </div>
+
+              <!-- Load More Reviews Button -->
+              <button class="btn btn-outline-secondary">Load More Reviews</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Cart and Wishlist Management JS -->
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/wishlist.js"></script>
+  
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/api.js"></script>
+  
+  <script>
+    // Get product ID from URL
+    function getProductIdFromURL() {
+      const urlParams = new URLSearchParams(window.location.search);
+      return urlParams.get('id');
+    }
+
+    // Load product data from API
+    async function loadProductData() {
+      const productId = getProductIdFromURL();
+      
+      if (!productId) {
+        const mainContent = document.querySelector('main') || document.getElementById('main-content');
+        if (mainContent) {
+          mainContent.innerHTML = '<div class="container my-5"><div class="alert alert-danger">Product ID is required</div></div>';
+        }
+        return;
+      }
+
+      try {
+        // Show loading state - but preserve the structure
+        const mainContent = document.querySelector('main') || document.getElementById('main-content');
+        if (mainContent) {
+          mainContent.innerHTML = '<div class="container my-5"><div class="text-center"><i class="fas fa-spinner fa-spin fa-3x text-muted"></i><p class="mt-3 text-muted">Loading product...</p></div></div>';
+        }
+
+        const response = await apiClient.getProduct(productId);
+        
+        if (response && response.success && response.data) {
+          const product = response.data;
+          renderProductDetails(product);
+        } else {
+          const mainContent = document.querySelector('main') || document.getElementById('main-content');
+          if (mainContent) {
+            mainContent.innerHTML = '<div class="container my-5"><div class="alert alert-danger">Product not found. ' + (response?.message || '') + '</div></div>';
+          }
+        }
+      } catch (error) {
+        console.error('Error loading product:', error);
+        const mainContent = document.querySelector('main') || document.getElementById('main-content');
+        if (mainContent) {
+          const errorMsg = error.message || 'Error loading product. Please check the console for details.';
+          mainContent.innerHTML = `<div class="container my-5"><div class="alert alert-danger"><strong>Error:</strong> ${errorMsg}<br><small>Please check the browser console for more details.</small></div></div>`;
+        }
+      }
+    }
+
+    // Render product details
+    function renderProductDetails(product) {
+      // Update page title
+      document.title = product.title + ' | Mugarura Steel';
+      
+      // Get primary image or first image
+      let primaryImage = '';
+      let images = product.images || [];
+      if (images.length > 0) {
+        const primaryImg = images.find(img => img.is_primary) || images[0];
+        primaryImage = primaryImg.image_url.startsWith('http') ? primaryImg.image_url : primaryImg.image_url;
+      } else if (product.primary_image) {
+        primaryImage = product.primary_image.startsWith('http') ? product.primary_image : product.primary_image;
+      } else {
+        primaryImage = 'https://via.placeholder.com/600/cccccc/999999?text=No+Image';
+      }
+
+      // Get the main content container
+      const mainContent = document.querySelector('main') || document.getElementById('main-content');
+      if (!mainContent) return;
+
+      // Build breadcrumb HTML
+      const breadcrumbHtml = `
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            ${product.category_name ? `<li class="breadcrumb-item"><a href="category.html?cat=${product.category_slug || product.category_id}">${product.category_name}</a></li>` : ''}
+            <li class="breadcrumb-item active" aria-current="page">${product.title}</li>
+          </ol>
+        </nav>
+      `;
+
+      // Build thumbnails HTML
+      let thumbnailsHtml = '';
+      if (images.length > 0) {
+        images.forEach((img, index) => {
+          const imgUrl = img.image_url.startsWith('http') ? img.image_url : img.image_url;
+          thumbnailsHtml += `
+            <img 
+              src="${imgUrl}" 
+              alt="${img.alt_text || product.title + ' - View ' + (index + 1)}" 
+              class="img-thumbnail ${index === 0 ? 'active' : ''}"
+              style="cursor: pointer; width: 80px; height: 80px; object-fit: cover;"
+              onclick="changeMainImage('${imgUrl}', this)"
+            >`;
+        });
+      }
+
+      // Update product info
+      const rating = Math.round(product.rating || 0);
+      const fullStars = '★'.repeat(rating);
+      const emptyStars = '★'.repeat(5 - rating);
+      const priceRWF = Math.round(product.price);
+      const comparePriceRWF = product.compare_price ? Math.round(product.compare_price) : null;
+      const discount = comparePriceRWF && comparePriceRWF > priceRWF ? Math.round((1 - priceRWF / comparePriceRWF) * 100) : null;
+      
+      // Build the complete product page HTML
+      const productPageHtml = `
+        <div class="container my-4">
+          ${breadcrumbHtml}
+
+          <div class="row g-4">
+            <!-- Product Images -->
+            <div class="col-md-6">
+              <!-- Main Image -->
+              <div class="product-gallery-main mb-3">
+                <img 
+                  src="${primaryImage}" 
+                  alt="${product.title}" 
+                  id="mainProductImage"
+                  class="img-fluid rounded"
+                >
+              </div>
+              
+              <!-- Thumbnail Gallery -->
+              <div class="product-gallery-thumbnails d-flex gap-2">
+                ${thumbnailsHtml || '<p class="text-muted small">No additional images</p>'}
+              </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="col-md-6">
+              <div class="product-info">
+                <!-- Brand & Rating -->
+                <div class="mb-2">
+                  ${product.brand_name ? `<span class="badge bg-secondary">${product.brand_name}</span>` : ''}
+                  <div class="product-rating d-inline-block ms-2">
+                    <span class="star-fill">${fullStars}</span><span class="star-empty">${emptyStars}</span>
+                    <a href="#reviews" class="text-decoration-none ms-2">(${product.review_count || 0} reviews)</a>
+                  </div>
+                </div>
+
+                <!-- Product Title -->
+                <h1 class="mb-3">${product.title}</h1>
+
+                <!-- Price -->
+                <div class="product-price mb-4">
+                  <span class="h2 text-primary fw-bold" data-original-rwf="${priceRWF}">RWF ${priceRWF.toLocaleString()}</span>
+                  ${discount ? `
+                    <span class="text-muted text-decoration-line-through ms-2 fs-5" data-original-rwf="${comparePriceRWF}">RWF ${comparePriceRWF.toLocaleString()}</span>
+                    <span class="badge bg-success ms-2">Save ${discount}%</span>
+                  ` : ''}
+                </div>
+
+                <!-- Stock Status -->
+                <div class="mb-4">
+                  ${product.stock_quantity > 0 ? `
+                    <span class="badge bg-success"><i class="fas fa-check-circle"></i> In Stock (${product.stock_quantity} available)</span>
+                  ` : `
+                    <span class="badge bg-danger"><i class="fas fa-times-circle"></i> Out of Stock</span>
+                  `}
+                </div>
+
+                <!-- Description -->
+                <div class="product-description mb-4">
+                  <h5 class="mb-3">Description</h5>
+                  <div class="text-muted">${product.description ? product.description.replace(/\n/g, '<br>').replace(/'/g, "&#39;") : 'No description available.'}</div>
+                </div>
+
+                <!-- Quantity & Add to Cart -->
+                <div class="product-actions mb-4">
+                  <div class="quantity-selector mb-3">
+                    <label for="quantity" class="form-label fw-semibold me-3">Quantity:</label>
+                    <div class="d-inline-flex align-items-center">
+                      <button class="quantity-btn-minus" type="button" onclick="decreaseQuantity()">−</button>
+                      <input 
+                        type="number" 
+                        id="quantity" 
+                        name="quantity" 
+                        class="form-control text-center" 
+                        value="1" 
+                        min="1" 
+                        max="${product.stock_quantity || 999}"
+                        style="width: 80px;"
+                      >
+                      <button class="quantity-btn-plus" type="button" onclick="increaseQuantity()">+</button>
+                    </div>
+                  </div>
+                  <div class="d-flex gap-2">
+                    <button class="btn btn-primary btn-lg flex-grow-1 add-to-cart-btn" id="addToCartBtn" data-product-id="${product.id}" ${product.stock_quantity <= 0 ? 'disabled' : ''}>
+                      <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                    </button>
+                    <button class="btn btn-outline-danger wishlist-btn" id="addToWishlistBtn" data-product-id="${product.id}">
+                      <i class="far fa-heart"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Additional Info -->
+                <div class="shipping-info">
+                  <div class="d-flex mb-2">
+                    <span class="me-2">🚚</span>
+                    <div>
+                      <strong>Free Shipping</strong> on orders over RWF 50,000
+                      <br>
+                      <small class="text-muted">Estimated delivery: 3-5 business days</small>
+                    </div>
+                  </div>
+                  <div class="d-flex mb-2">
+                    <span class="me-2">↩️</span>
+                    <div>
+                      <strong>30-Day Returns</strong>
+                      <br>
+                      <small class="text-muted">Hassle-free returns within 30 days</small>
+                    </div>
+                  </div>
+                  <div class="d-flex">
+                    <span class="me-2">🔒</span>
+                    <div>
+                      <strong>Secure Checkout</strong>
+                      <br>
+                      <small class="text-muted">Your payment information is secure</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      // Replace the main content
+      mainContent.innerHTML = productPageHtml;
+
+      // Initialize cart and wishlist buttons
+      if (typeof initCartFunctionality === 'function') {
+        initCartFunctionality();
+      }
+      if (typeof initWishlistFunctionality === 'function') {
+        initWishlistFunctionality();
+      }
+
+      // Apply currency conversion
+      const savedCountry = localStorage.getItem('selectedCountry');
+      if (savedCountry) {
+        try {
+          const countryData = JSON.parse(savedCountry);
+          window.dispatchEvent(new CustomEvent('currencyChanged', { detail: { code: countryData.code } }));
+        } catch (e) {}
+      }
+    }
+
+    // Change main image when thumbnail is clicked
+    function changeMainImage(imageSrc, thumbnail) {
+      const mainImg = document.getElementById('mainProductImage');
+      if (mainImg) mainImg.src = imageSrc;
+      if (thumbnail) {
+        document.querySelectorAll('.img-thumbnail').forEach(img => img.classList.remove('active'));
+        thumbnail.classList.add('active');
+      }
+    }
+
+    // Quantity controls
+    function increaseQuantity() {
+      const qtyInput = document.getElementById('quantity');
+      if (qtyInput) {
+        const max = parseInt(qtyInput.max) || 999;
+        const current = parseInt(qtyInput.value) || 1;
+        if (current < max) {
+          qtyInput.value = current + 1;
+        }
+      }
+    }
+
+    function decreaseQuantity() {
+      const qtyInput = document.getElementById('quantity');
+      if (qtyInput) {
+        const current = parseInt(qtyInput.value) || 1;
+        if (current > 1) {
+          qtyInput.value = current - 1;
+        }
+      }
+    }
+
+    // Initialize on page load - wait for apiClient to be available
+    document.addEventListener('DOMContentLoaded', function() {
+      // Wait a bit for apiClient to be loaded
+      if (typeof apiClient === 'undefined') {
+        // Try again after a delay
+        setTimeout(function() {
+          if (typeof apiClient !== 'undefined') {
+            loadProductData();
+          } else {
+            console.error('apiClient is not available');
+            const mainContent = document.querySelector('main') || document.getElementById('main-content');
+            if (mainContent) {
+              mainContent.innerHTML = '<div class="container my-5"><div class="alert alert-danger">Error: API client not loaded. Please refresh the page.</div></div>';
+            }
+          }
+        }, 500);
+      } else {
+        loadProductData();
+      }
+    });
+
+    // Include partials
+    fetch('partials/header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('header-placeholder').innerHTML = data;
+        // Update cart and wishlist counts after header loads
+        if (typeof CartManager !== 'undefined') {
+          CartManager.updateCartCount();
+        }
+        if (typeof WishlistManager !== 'undefined') {
+          WishlistManager.updateWishlistCount();
+        }
+      })
+      .catch(err => console.error('Error loading header:', err));
+    
+    fetch('partials/footer.html')
+      .then(response => response.text())
+      .then(data => document.getElementById('footer-placeholder').innerHTML = data)
+      .catch(err => console.error('Error loading footer:', err));
+  </script>
+</body>
+</html>
+

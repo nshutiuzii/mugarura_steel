@@ -1,0 +1,5 @@
+<?php
+header('Content-Type: application/json');
+echo json_encode(['success' => true, 'message' => 'API is working', 'path' => __DIR__]);
+?>
+
